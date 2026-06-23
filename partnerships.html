@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WS Agency — Technology Partnerships</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/mobile-anim.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/partnerships.css">
+</head>
+<body>
+
+  <!-- ========== BACKGROUND ========== -->
+  <div class="bg-anim">
+    <canvas id="ferrofluid-bg" class="bg-video"></canvas>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="WS Agency" class="nav-logo-img">
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#what-we-build">What We Build</a></li>
+        <li><a href="index.html#how-it-works">How It Works</a></li>
+        <li><a href="index.html#results">Results</a></li>
+        <li><a href="training.html">Training</a></li>
+        <li><a href="agent-platform.html">Agent Platform</a></li>
+        <li class="nav-dropdown">
+          <a href="#" class="nav-active">Explore <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="dropdown-menu">
+            <a href="partnerships.html" class="nav-active-sub">Partnerships</a>
+            <a href="ai-insights.html">AI Insights</a>
+          </div>
+        </li>
+      </ul>
+      <div class="nav-right">
+        <a href="signin.html" class="nav-signin">Sign in</a>
+        <a href="contact.html" class="nav-cta">Get in Touch</a>
+      </div>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <main id="page-content">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-badge">Technology Partners</div>
+      <h1 class="hero-headline" id="heroVPTarget">Built With the World's Leading Platforms</h1>
+      <p class="hero-sub"><span id="heroTypeTarget" class="text-type"></span></p>
+      <div class="hero-actions">
+        <a href="#partners" class="btn btn-primary">See Our Partners</a>
+        <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partner Logo Pills Bar -->
+  <div class="partners-overview">
+    <div class="container">
+      <div class="partners-pills">
+
+        <a href="#google" class="partner-pill google-pill anim-fade-up">
+          <div class="pill-swatch google-swatch">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#fff"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#fff" opacity="0.85"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#fff" opacity="0.7"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#fff" opacity="0.9"/>
+            </svg>
+          </div>
+          <div class="pill-info">
+            <span class="pill-name">Google</span>
+            <span class="pill-tagline">Cloud &amp; AI</span>
+          </div>
+        </a>
+
+        <a href="#microsoft" class="partner-pill microsoft-pill anim-fade-up">
+          <div class="pill-swatch microsoft-swatch">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <rect x="2" y="2" width="9" height="9" fill="#fff"/>
+              <rect x="13" y="2" width="9" height="9" fill="#fff" opacity="0.85"/>
+              <rect x="2" y="13" width="9" height="9" fill="#fff" opacity="0.85"/>
+              <rect x="13" y="13" width="9" height="9" fill="#fff"/>
+            </svg>
+          </div>
+          <div class="pill-info">
+            <span class="pill-name">Microsoft</span>
+            <span class="pill-tagline">Enterprise</span>
+          </div>
+        </a>
+
+        <a href="#aws" class="partner-pill aws-pill anim-fade-up">
+          <div class="pill-swatch aws-swatch">
+            <svg width="22" height="14" viewBox="0 0 40 24" fill="none">
+              <path d="M11.5 14.5c-2.5 1.2-5.5 1.8-8.5 1.5C1 15.7 0 14.5 0 13c0-1 .5-2 1.5-2.5C2 10 3 9.8 4 9.8c.3 0 .6 0 .9.05C5.5 7 7.5 5.5 10 5.5c.5 0 1 .1 1.5.2C12.5 4.7 14 4 15.5 4c2 0 3.7 1 4.8 2.5C21 6.2 21.7 6 22.5 6c2.5 0 4.5 2 4.5 4.5 0 .3 0 .6-.05.9C28 11.8 29 12.7 29 14c0 1.5-1.2 2.5-2.8 2.5H11.5z" fill="#fff" opacity="0.9"/>
+              <path d="M33 20l3-6 3 6M34.2 18h3.6" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="pill-info">
+            <span class="pill-name">AWS</span>
+            <span class="pill-tagline">Infrastructure</span>
+          </div>
+        </a>
+
+        <a href="#meta" class="partner-pill meta-pill anim-fade-up">
+          <div class="pill-swatch meta-swatch">
+            <svg width="22" height="14" viewBox="0 0 48 30" fill="none">
+              <path d="M3 27C3 27 1 24 1 19c0-5 3-10 7-10 3 0 5 2 8 7l3 5 3-5c3-5 5-7 8-7 4 0 7 5 7 10 0 5-2 8-2 8" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </div>
+          <div class="pill-info">
+            <span class="pill-name">Meta</span>
+            <span class="pill-tagline">Social &amp; Messaging</span>
+          </div>
+        </a>
+
+        <a href="#hubspot" class="partner-pill hubspot-pill anim-fade-up">
+          <div class="pill-swatch hubspot-swatch">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <circle cx="17" cy="7" r="3" fill="#fff"/>
+              <path d="M17 10v4M9 14a5 5 0 1 0 0-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="9" cy="11" r="3" fill="#fff" opacity="0.9"/>
+            </svg>
+          </div>
+          <div class="pill-info">
+            <span class="pill-name">HubSpot</span>
+            <span class="pill-tagline">CRM &amp; Marketing</span>
+          </div>
+        </a>
+
+        <a href="#openai" class="partner-pill openai-pill anim-fade-up">
+          <div class="pill-swatch openai-swatch">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2l1.8 5.4L19 9l-5.2 3 1.8 5.4L12 14.4l-3.6 3L10.2 12 5 9l5.2-1.6z" fill="#fff"/>
+            </svg>
+          </div>
+          <div class="pill-info">
+            <span class="pill-name">OpenAI</span>
+            <span class="pill-tagline">AI &amp; Language Models</span>
+          </div>
+        </a>
+
+        <a href="#twilio" class="partner-pill twilio-pill anim-fade-up">
+          <div class="pill-swatch twilio-swatch">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="#fff" stroke-width="2" fill="none"/>
+              <path d="M8 12c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4" stroke="#fff" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+              <circle cx="12" cy="12" r="1.5" fill="#fff"/>
+            </svg>
+          </div>
+          <div class="pill-info">
+            <span class="pill-name">Twilio</span>
+            <span class="pill-tagline">Voice &amp; Messaging</span>
+          </div>
+        </a>
+
+        <a href="#salesforce" class="partner-pill salesforce-pill anim-fade-up">
+          <div class="pill-swatch salesforce-swatch">
+            <svg width="22" height="16" viewBox="0 0 32 22" fill="none">
+              <path d="M13 18c-2.5 1-5.5 1.5-8 .8C2.5 18.1 1 16.5 1 14.5c0-1.2.6-2.3 1.6-3C3 11 4 10.8 5 10.8c.3 0 .6 0 .9.05C6.5 8 8.5 6.5 11 6.5c.5 0 1 .08 1.5.2C13.5 5.5 15 4.5 16.5 4.5c2.2 0 4 1.2 5 3C22 7.2 22.8 7 23.5 7c3 0 5.5 2.5 5.5 5.5 0 .4-.05.8-.12 1.2C30 14.2 31 15.4 31 16.8c0 1.8-1.5 3.2-3.5 3.2H13z" fill="#fff" opacity="0.95"/>
+            </svg>
+          </div>
+          <div class="pill-info">
+            <span class="pill-name">Salesforce</span>
+            <span class="pill-tagline">CRM &amp; Enterprise</span>
+          </div>
+        </a>
+
+        <a href="#stripe" class="partner-pill stripe-pill anim-fade-up">
+          <div class="pill-swatch stripe-swatch">
+            <svg width="18" height="22" viewBox="0 0 18 24" fill="none">
+              <path d="M7.5 9c0-1.1 1-2 2.5-2 2 0 4 .8 5.5 2L17 5.5C15 4 12.5 3 10 3 6 3 3 5.5 3 9c0 5.5 7.5 4.5 7.5 7 0 1.2-1.1 2-2.8 2-2.2 0-4.3-1-5.7-2.5L0 19c1.8 1.8 4.5 3 7.5 3 4.2 0 7.5-2.2 7.5-6 0-5.8-7.5-4.8-7.5-7z" fill="#fff"/>
+            </svg>
+          </div>
+          <div class="pill-info">
+            <span class="pill-name">Stripe</span>
+            <span class="pill-tagline">Payments &amp; Billing</span>
+          </div>
+        </a>
+
+        <a href="#slack" class="partner-pill slack-pill anim-fade-up">
+          <div class="pill-swatch slack-swatch">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="3" width="7" height="7" rx="1.5" fill="#fff" opacity="0.9"/>
+              <rect x="14" y="3" width="7" height="7" rx="1.5" fill="#fff" opacity="0.7"/>
+              <rect x="3" y="14" width="7" height="7" rx="1.5" fill="#fff" opacity="0.7"/>
+              <rect x="14" y="14" width="7" height="7" rx="1.5" fill="#fff" opacity="0.9"/>
+            </svg>
+          </div>
+          <div class="pill-info">
+            <span class="pill-name">Slack</span>
+            <span class="pill-tagline">Team Communication</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Google Section -->
+  <section class="partner-section partner-section-light" id="google">
+    <div class="container">
+      <div class="partner-grid">
+
+        <!-- Left: Content -->
+        <div class="partner-content anim-fade-up">
+          <span class="section-tag">Cloud &amp; AI</span>
+          <h2 class="partner-title">Google — Cloud Intelligence at Every Layer</h2>
+          <div class="partner-desc">
+            <p>As a Google Cloud Partner, we deploy AI agents on infrastructure that powers billions of daily interactions. Every voice AI we build leverages Google's Text-to-Speech and Speech-to-Text APIs — the same models behind Google Assistant — for natural, high-accuracy conversation handling.</p>
+            <p>Google Workspace integration means the systems we build slot directly into your team's existing tools. Leads booked by the AI Receptionist land in Google Calendar. Campaign data flows into Google Sheets. Applicant scores feed into Google Docs-based hiring workflows — no new software for your team to learn.</p>
+            <p>For marketing clients, Google Ads API access lets the Marketing Dashboard pull real spend and performance data directly from the source. No manual CSV exports. No data discrepancies. Live data, classified and delivered before your team starts the day.</p>
+          </div>
+          <div class="capabilities-list">
+            <div class="cap-item"><span class="cap-dot" style="background:#4285F4;"></span>Google Cloud Platform</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#4285F4;"></span>Vertex AI</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#4285F4;"></span>Google Workspace</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#4285F4;"></span>Google Ads API</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#4285F4;"></span>Speech-to-Text / TTS</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#4285F4;"></span>Google Analytics</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Build With Google Integration</a>
+        </div>
+
+        <!-- Right: GCP Console Mock -->
+        <div class="anim-fade-up">
+          <div class="portal-card">
+            <div class="portal-accent-bar" style="background: linear-gradient(90deg, #4285F4, #34A853);"></div>
+            <div class="portal-header">
+              <span class="portal-header-dot ph-red"></span>
+              <span class="portal-header-dot ph-yellow"></span>
+              <span class="portal-header-dot ph-green"></span>
+              <span class="portal-title">Google Cloud Console</span>
+            </div>
+            <div class="portal-body">
+              <div class="portal-project-row">
+                <span class="portal-project-name">ws-agency-production</span>
+                <span class="portal-region-tag">us-central1</span>
+              </div>
+              <div class="portal-services">
+                <div class="portal-service-row">
+                  <span class="service-status-dot dot-green"></span>
+                  <span class="service-name">Compute Engine</span>
+                  <span class="service-pill sp-running">Running</span>
+                </div>
+                <div class="portal-service-row">
+                  <span class="service-status-dot dot-blue"></span>
+                  <span class="service-name">Cloud Run</span>
+                  <span class="service-value">3 instances</span>
+                  <span class="service-pill sp-active">Active</span>
+                </div>
+                <div class="portal-service-row">
+                  <span class="service-status-dot dot-green"></span>
+                  <span class="service-name">Speech API</span>
+                  <span class="service-pill sp-active">Active</span>
+                </div>
+                <div class="portal-service-row">
+                  <span class="service-status-dot dot-purple"></span>
+                  <span class="service-name">Vertex AI</span>
+                  <span class="service-pill sp-deployed">Deployed</span>
+                </div>
+              </div>
+              <div class="portal-sparkline">
+                <div class="sparkline-label">API Requests — Last 7 days</div>
+                <div class="sparkline-bars">
+                  <div class="sparkline-bar" style="height:55%;background:#4285F4;"></div>
+                  <div class="sparkline-bar" style="height:70%;background:#4285F4;"></div>
+                  <div class="sparkline-bar" style="height:60%;background:#4285F4;"></div>
+                  <div class="sparkline-bar" style="height:80%;background:#4285F4;"></div>
+                  <div class="sparkline-bar" style="height:65%;background:#4285F4;"></div>
+                  <div class="sparkline-bar" style="height:90%;background:#4285F4;"></div>
+                  <div class="sparkline-bar" style="height:100%;background:#4285F4;opacity:1;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Microsoft Section -->
+  <section class="partner-section partner-section-white" id="microsoft">
+    <div class="container">
+      <div class="partner-grid reverse">
+
+        <!-- Left: Azure Portal Mock (reversed layout, visually left) -->
+        <div class="anim-fade-up">
+          <div class="portal-card">
+            <div class="portal-accent-bar" style="background: linear-gradient(90deg, #7B68EE, #0078D4);"></div>
+            <div class="portal-header">
+              <span class="portal-header-dot ph-red"></span>
+              <span class="portal-header-dot ph-yellow"></span>
+              <span class="portal-header-dot ph-green"></span>
+              <span class="portal-title">Azure Portal</span>
+            </div>
+            <div class="portal-body">
+              <div class="portal-project-row">
+                <span class="portal-project-name">WS-Agency-Prod</span>
+                <span class="portal-region-tag">East US 2</span>
+              </div>
+              <div style="font-size:11px;font-weight:600;color:#6B7280;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:10px;">Resource Group: rg-clients-prod</div>
+              <div class="portal-services">
+                <div class="portal-service-row">
+                  <span class="service-status-dot dot-purple"></span>
+                  <span class="service-name">Azure OpenAI Service</span>
+                  <span class="service-pill sp-deployed">Deployed</span>
+                </div>
+                <div class="portal-service-row">
+                  <span class="service-status-dot dot-green"></span>
+                  <span class="service-name">App Service</span>
+                  <span class="service-pill sp-running">Running</span>
+                </div>
+                <div class="portal-service-row">
+                  <span class="service-status-dot dot-blue"></span>
+                  <span class="service-name">Storage Account</span>
+                  <span class="service-pill sp-active">Active</span>
+                </div>
+              </div>
+              <div class="portal-cost-row">
+                <span class="cost-label">Current month cost</span>
+                <span class="cost-value">$842.17</span>
+              </div>
+              <div class="portal-cost-row">
+                <span class="cost-label">Forecasted</span>
+                <span class="cost-value" style="color:#34D399;">$920 est.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="partner-content anim-fade-up">
+          <span class="section-tag">Enterprise &amp; Productivity</span>
+          <h2 class="partner-title">Microsoft — Enterprise Automation at Scale</h2>
+          <div class="partner-desc">
+            <p>Microsoft's ecosystem is where most enterprises already live. Outlook, Teams, SharePoint, Dynamics 365 — your team uses these every day. Our Microsoft partnership lets us build AI agents that work inside that ecosystem, not alongside it as a separate tool to manage.</p>
+            <p>Azure OpenAI Service gives us enterprise-grade access to GPT-4 with data residency guarantees and compliance controls required by larger organizations. For clients who need SOC 2 compliance or specific data handling — Azure delivers that layer without sacrificing AI capability.</p>
+            <p>Through the Microsoft 365 integration layer, AI outputs land where your team already works. A hiring pipeline that scores applicants and posts results to a SharePoint list. A Marketing Dashboard that emails summaries through Outlook. An AI Receptionist that pings the sales team directly in Teams when a high-value lead is qualified.</p>
+          </div>
+          <div class="capabilities-list">
+            <div class="cap-item"><span class="cap-dot" style="background:#7B68EE;"></span>Azure OpenAI Service</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#7B68EE;"></span>Microsoft 365</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#7B68EE;"></span>Teams Integration</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#7B68EE;"></span>SharePoint &amp; Dynamics</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#7B68EE;"></span>Power Automate</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#7B68EE;"></span>Azure Cloud</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Build With Microsoft Integration</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- AWS Section -->
+  <section class="partner-section partner-section-light" id="aws">
+    <div class="container">
+      <div class="partner-grid">
+
+        <!-- Left: Content -->
+        <div class="partner-content anim-fade-up">
+          <span class="section-tag">Infrastructure &amp; Scale</span>
+          <h2 class="partner-title">AWS — The Infrastructure That Never Sleeps</h2>
+          <div class="partner-desc">
+            <p>Amazon Web Services powers 33% of the internet — including the majority of AI workloads running in production today. Our AWS partnership gives clients access to enterprise cloud infrastructure with the reliability guarantees that matter: 99.99% SLA, multi-region redundancy, and auto-scaling that handles traffic spikes without manual intervention.</p>
+            <p>For voice AI systems, Amazon Connect provides the telephony backbone — handling thousands of concurrent calls with built-in AI and CRM integration. Combined with Lambda for serverless logic and SES for automated email, every touchpoint in the customer journey can be automated and tracked.</p>
+            <p>Data-heavy clients benefit from the S3 + Redshift combination: raw data stored in S3, transformed and queryable in Redshift, with scheduled jobs running on Lambda that keep everything current. The Marketing Dashboard, Hiring Pipeline, and reporting tools all have AWS-hosted variants for clients who require enterprise-grade data infrastructure.</p>
+          </div>
+          <div class="capabilities-list">
+            <div class="cap-item"><span class="cap-dot" style="background:#FF9900;"></span>Amazon Connect</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#FF9900;"></span>AWS Lambda</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#FF9900;"></span>S3 &amp; Redshift</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#FF9900;"></span>SES Email</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#FF9900;"></span>EC2 &amp; ECS</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#FF9900;"></span>CloudWatch</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Build With AWS Integration</a>
+        </div>
+
+        <!-- Right: AWS Console Mock -->
+        <div class="anim-fade-up">
+          <div class="portal-card">
+            <div class="portal-accent-bar" style="background: linear-gradient(90deg, #FF9900, #FF6600);"></div>
+            <div class="portal-header">
+              <span class="portal-header-dot ph-red"></span>
+              <span class="portal-header-dot ph-yellow"></span>
+              <span class="portal-header-dot ph-green"></span>
+              <span class="portal-title">AWS Management Console</span>
+            </div>
+            <div class="portal-body">
+              <div class="portal-project-row">
+                <span class="portal-project-name">ws-agency-prod</span>
+                <span class="portal-region-tag">us-east-1</span>
+              </div>
+              <div class="portal-services">
+                <div class="portal-service-row">
+                  <span class="service-status-dot dot-amber"></span>
+                  <span class="service-name">Lambda</span>
+                  <span class="service-value">847 invocations</span>
+                  <span class="service-pill sp-active">Active</span>
+                </div>
+                <div class="portal-service-row">
+                  <span class="service-status-dot dot-green"></span>
+                  <span class="service-name">Connect</span>
+                  <span class="service-value">12 active</span>
+                  <span class="service-pill sp-running">Running</span>
+                </div>
+                <div class="portal-service-row">
+                  <span class="service-status-dot dot-blue"></span>
+                  <span class="service-name">S3</span>
+                  <span class="service-value">2.4 TB stored</span>
+                  <span class="service-pill sp-active">Active</span>
+                </div>
+                <div class="portal-service-row">
+                  <span class="service-status-dot dot-green"></span>
+                  <span class="service-name">SES</span>
+                  <span class="service-value">1,204 sent</span>
+                  <span class="service-pill sp-running">Running</span>
+                </div>
+              </div>
+              <div class="portal-cost-row">
+                <span class="cost-label">Month-to-date cost</span>
+                <span class="cost-value">$1,204.88</span>
+              </div>
+              <div class="portal-cost-row">
+                <span class="cost-label">Uptime SLA</span>
+                <span class="cost-value" style="color:#34D399;">99.99%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Meta Section -->
+  <section class="partner-section partner-section-white" id="meta">
+    <div class="container">
+      <div class="partner-grid reverse">
+
+        <!-- Left: Meta Business Suite Mock (reversed, visually left) -->
+        <div class="anim-fade-up">
+          <div class="portal-card">
+            <div class="portal-accent-bar" style="background: linear-gradient(90deg, #0081FB, #00C6FF);"></div>
+            <div class="portal-header">
+              <span class="portal-header-dot ph-red"></span>
+              <span class="portal-header-dot ph-yellow"></span>
+              <span class="portal-header-dot ph-green"></span>
+              <span class="portal-title">Meta Business Suite</span>
+            </div>
+            <div class="portal-body">
+              <div class="portal-project-row">
+                <span class="portal-project-name">Client Ad Account</span>
+                <span class="portal-region-tag">Act #847201</span>
+              </div>
+              <div style="font-size:11px;font-weight:600;color:#6B7280;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:10px;">Active Campaigns</div>
+              <div class="campaign-row">
+                <span class="service-status-dot dot-green"></span>
+                <span class="campaign-name">Spring Lead Gen — FB</span>
+                <span class="campaign-spend">$4,200</span>
+                <span class="campaign-roas">4.2x</span>
+              </div>
+              <div class="campaign-row">
+                <span class="service-status-dot dot-green"></span>
+                <span class="campaign-name">Retargeting — IG Stories</span>
+                <span class="campaign-spend">$1,800</span>
+                <span class="campaign-roas">6.1x</span>
+              </div>
+              <div class="campaign-row">
+                <span class="service-status-dot dot-amber"></span>
+                <span class="campaign-name">Awareness — Broad</span>
+                <span class="campaign-spend">$950</span>
+                <span class="campaign-roas">2.8x</span>
+              </div>
+              <div class="whatsapp-badge">
+                <div class="whatsapp-badge-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.37 5.07L2 22l5.09-1.34A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z" fill="#fff"/></svg>
+                </div>
+                <span class="whatsapp-badge-text">WhatsApp Business messages</span>
+                <span class="whatsapp-badge-count">312 today</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="partner-content anim-fade-up">
+          <span class="section-tag">Social &amp; Messaging</span>
+          <h2 class="partner-title">Meta — Where Your Customers Already Are</h2>
+          <div class="partner-desc">
+            <p>Facebook and Instagram are where most small and mid-size businesses run their customer acquisition. Our Meta Business Partner status gives us direct API access to ad performance data, audience insights, and the Meta Conversions API — the reliable way to track conversions that survives browser privacy changes.</p>
+            <p>WhatsApp Business API integration means the AI Receptionist doesn't just handle phone calls — it handles WhatsApp messages too. A customer who messages your business on WhatsApp at 2AM gets an immediate, intelligent response. Qualified, routed, and followed up — without a human touching it.</p>
+            <p>For marketing clients, direct Meta Ads API access means the Marketing Dashboard classifies Facebook and Instagram campaigns with the same accuracy as Google Ads — no middleware, no export lag, no discrepancies between what Meta reports and what the dashboard shows.</p>
+          </div>
+          <div class="capabilities-list">
+            <div class="cap-item"><span class="cap-dot" style="background:#0081FB;"></span>Meta Ads API</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#0081FB;"></span>WhatsApp Business API</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#0081FB;"></span>Instagram Graph API</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#0081FB;"></span>Conversions API</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#0081FB;"></span>Facebook Pages API</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#0081FB;"></span>Meta Business Suite</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Build With Meta Integration</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HubSpot Section -->
+  <section class="partner-section partner-section-light" id="hubspot">
+    <div class="container">
+      <div class="partner-grid">
+
+        <!-- Left: Content -->
+        <div class="partner-content anim-fade-up">
+          <span class="section-tag">CRM &amp; Marketing</span>
+          <h2 class="partner-title">HubSpot — The CRM at the Center of It All</h2>
+          <div class="partner-desc">
+            <p>HubSpot is the CRM of choice for thousands of growing businesses — and it's where AI outputs need to land. As a HubSpot Solutions Partner, we build AI systems that write directly to your HubSpot contacts, deals, and activities. Every lead qualified by the AI Receptionist becomes a HubSpot contact with full context: how they found you, what they asked, how they scored.</p>
+            <p>The Marketing Dashboard integrates with HubSpot's marketing analytics to combine ad performance with pipeline data — so you see not just which campaigns get clicks, but which campaigns get clients. The attribution data that most businesses never actually use, made accessible and automated.</p>
+            <p>For hiring clients using HubSpot as a lightweight ATS, the Hiring Pipeline writes applicant scores, notes, and status updates directly to HubSpot records. One system. One place your team looks. No switching between tools to see where every candidate stands.</p>
+          </div>
+          <div class="capabilities-list">
+            <div class="cap-item"><span class="cap-dot" style="background:#FF7A59;"></span>HubSpot CRM API</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#FF7A59;"></span>Contacts &amp; Deals</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#FF7A59;"></span>Marketing Analytics</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#FF7A59;"></span>Sales Pipeline</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#FF7A59;"></span>HubSpot Workflows</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#FF7A59;"></span>Solutions Partner Program</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Build With HubSpot Integration</a>
+        </div>
+
+        <!-- Right: HubSpot CRM Mock -->
+        <div class="anim-fade-up">
+          <div class="portal-card">
+            <div class="portal-accent-bar" style="background: linear-gradient(90deg, #FF7A59, #FF9E7A);"></div>
+            <div class="portal-header">
+              <span class="portal-header-dot ph-red"></span>
+              <span class="portal-header-dot ph-yellow"></span>
+              <span class="portal-header-dot ph-green"></span>
+              <span class="portal-title">HubSpot CRM</span>
+            </div>
+            <div class="portal-body">
+              <div class="portal-project-row">
+                <span class="portal-project-name">WS Agency Client Portal</span>
+              </div>
+              <div style="font-size:11px;font-weight:600;color:#6B7280;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:10px;">Recent Contacts</div>
+              <div class="crm-contact-row">
+                <span class="service-status-dot dot-green"></span>
+                <span class="crm-contact-name">Sarah M.</span>
+                <span class="crm-score-badge score-hot">Hot</span>
+                <span class="crm-stage">Demo Scheduled</span>
+              </div>
+              <div class="crm-contact-row">
+                <span class="service-status-dot dot-amber"></span>
+                <span class="crm-contact-name">James R.</span>
+                <span class="crm-score-badge score-warm">Warm</span>
+                <span class="crm-stage">Contacted</span>
+              </div>
+              <div class="crm-contact-row">
+                <span class="service-status-dot dot-blue"></span>
+                <span class="crm-contact-name">Priya K.</span>
+                <span class="crm-score-badge score-cold">Cold</span>
+                <span class="crm-stage">New Lead</span>
+              </div>
+              <div class="crm-pipeline">
+                <div class="crm-pipeline-label">Deal Pipeline — Q2 2026</div>
+                <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
+                  <span style="font-size:12px;font-weight:700;color:#F9FAFB;">$148,400</span>
+                  <span style="font-size:11px;color:#6B7280;">of $200k target</span>
+                </div>
+                <div class="crm-pipeline-bar">
+                  <div class="crm-pipeline-fill" style="width:74%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- OpenAI Section -->
+  <section class="partner-section partner-section-white" id="openai">
+    <div class="container">
+      <div class="partner-grid reverse">
+
+        <!-- Left: OpenAI API Console Mock (reversed, visually left) -->
+        <div class="anim-fade-up">
+          <div class="portal-card">
+            <div class="portal-accent-bar" style="background: linear-gradient(90deg, #10A37F, #059669);"></div>
+            <div class="portal-header">
+              <span class="portal-header-dot ph-red"></span>
+              <span class="portal-header-dot ph-yellow"></span>
+              <span class="portal-header-dot ph-green"></span>
+              <span class="portal-title">OpenAI API Console</span>
+            </div>
+            <div class="portal-body">
+              <div class="portal-project-row">
+                <span class="portal-project-name">gpt-4o</span>
+                <span class="portal-region-tag">ws-agency-prod</span>
+              </div>
+              <div style="margin-bottom:16px;">
+                <div style="font-size:11px;font-weight:600;color:#6B7280;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:8px;">Token Usage — This Month</div>
+                <div style="height:8px;background:#1F2937;border-radius:4px;overflow:hidden;">
+                  <div style="width:68%;height:100%;background:linear-gradient(90deg,#10A37F,#059669);border-radius:4px;"></div>
+                </div>
+                <div style="display:flex;justify-content:space-between;margin-top:6px;">
+                  <span style="font-size:11px;color:#6B7280;">1.36M / 2M tokens</span>
+                  <span style="font-size:11px;font-weight:700;color:#10A37F;">68%</span>
+                </div>
+              </div>
+              <div style="font-size:11px;font-weight:600;color:#6B7280;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:10px;">Recent API Calls</div>
+              <div class="portal-service-row" style="margin-bottom:8px;">
+                <span class="service-status-dot dot-green"></span>
+                <span class="service-name">chat/completions</span>
+                <span class="service-value">200 OK</span>
+                <span class="service-pill sp-active" style="font-size:10px;">124ms</span>
+              </div>
+              <div class="portal-service-row" style="margin-bottom:8px;">
+                <span class="service-status-dot dot-green"></span>
+                <span class="service-name">chat/completions</span>
+                <span class="service-value">200 OK</span>
+                <span class="service-pill sp-running" style="font-size:10px;">89ms</span>
+              </div>
+              <div class="portal-service-row">
+                <span class="service-status-dot dot-green"></span>
+                <span class="service-name">chat/completions</span>
+                <span class="service-value">200 OK</span>
+                <span class="service-pill sp-deployed" style="font-size:10px;">201ms</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="partner-content anim-fade-up">
+          <span class="section-tag">AI &amp; Language Models</span>
+          <h2 class="partner-title">OpenAI — The Reasoning Engine Behind Every Agent</h2>
+          <div class="partner-desc">
+            <p>OpenAI's API gives us access to GPT-4o and the o-series reasoning models — the same technology behind ChatGPT Enterprise. Every AI agent we build that requires nuanced language understanding, complex reasoning, or multi-step task execution runs on OpenAI's model stack.</p>
+            <p>The difference between a chatbot and an actual AI agent is reasoning capability. Rule-based systems follow scripts. OpenAI-powered agents understand context, handle edge cases, and make judgment calls — the way a trained employee would, not the way a decision tree does.</p>
+            <p>Through the Assistants API, we build agents with persistent memory, file access, and tool-calling capabilities. An AI Receptionist that remembers a returning customer. A Copy Evaluator that references your brand guide as a live document. A Hiring Agent that builds institutional knowledge about what good candidates look like for your company.</p>
+          </div>
+          <div class="capabilities-list">
+            <div class="cap-item"><span class="cap-dot" style="background:#10A37F;"></span>GPT-4o API</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#10A37F;"></span>o-series Reasoning</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#10A37F;"></span>Assistants API</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#10A37F;"></span>Fine-tuning</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#10A37F;"></span>Embeddings &amp; Search</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#10A37F;"></span>Function Calling</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Build With OpenAI Integration</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Twilio Section -->
+  <section class="partner-section partner-section-light" id="twilio">
+    <div class="container">
+      <div class="partner-grid">
+
+        <!-- Left: Content -->
+        <div class="partner-content anim-fade-up">
+          <span class="section-tag">Voice &amp; Messaging</span>
+          <h2 class="partner-title">Twilio — Every Channel Your Customers Use</h2>
+          <div class="partner-desc">
+            <p>Twilio is the communications backbone behind our AI Receptionist. Every phone call your AI handles — inbound qualification, appointment booking, lead follow-up — runs through Twilio's Voice API. It gives us programmatic control over every aspect of the call: routing, recording, transcription, and handoff to a human when needed.</p>
+            <p>Beyond voice, Twilio's SMS and WhatsApp APIs let the AI Receptionist follow up with leads across the channel they prefer. A customer who calls and doesn't answer gets an automated SMS within minutes. A lead who comes in through WhatsApp gets the same qualification flow as a phone call — no channel left unmanaged.</p>
+            <p>Twilio's Studio flow builder combined with our Claude-powered AI logic creates conversations that feel human. The system knows when to be brief (appointment confirmations), when to ask follow-up questions (lead qualification), and when to hand off to a real person (complex service requests). Built on Twilio. Powered by AI.</p>
+          </div>
+          <div class="capabilities-list">
+            <div class="cap-item"><span class="cap-dot" style="background:#F22F46;"></span>Twilio Voice API</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#F22F46;"></span>SMS &amp; MMS</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#F22F46;"></span>WhatsApp Business</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#F22F46;"></span>Twilio Studio</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#F22F46;"></span>Programmable Messaging</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#F22F46;"></span>Call Recording &amp; Transcription</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Build With Twilio Integration</a>
+        </div>
+
+        <!-- Right: Twilio Console Mock -->
+        <div class="anim-fade-up">
+          <div class="portal-card">
+            <div class="portal-accent-bar" style="background: linear-gradient(90deg, #F22F46, #DC143C);"></div>
+            <div class="portal-header">
+              <span class="portal-header-dot ph-red"></span>
+              <span class="portal-header-dot ph-yellow"></span>
+              <span class="portal-header-dot ph-green"></span>
+              <span class="portal-title">Twilio Console</span>
+            </div>
+            <div class="portal-body">
+              <div class="portal-project-row">
+                <span class="portal-project-name">WS Agency</span>
+                <span class="portal-region-tag">AC7f3a…</span>
+              </div>
+              <div style="font-size:11px;font-weight:600;color:#6B7280;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:10px;">Recent Activity</div>
+              <div class="portal-service-row" style="margin-bottom:8px;">
+                <span class="service-status-dot dot-green"></span>
+                <span class="service-name" style="font-size:12px;">Inbound Call — +1 (555) 012-3456</span>
+                <span class="service-pill sp-running" style="font-size:10px;">3m 12s</span>
+              </div>
+              <div class="portal-service-row" style="margin-bottom:8px;">
+                <span class="service-status-dot dot-blue"></span>
+                <span class="service-name" style="font-size:12px;">SMS Sent — +1 (555) 987-6543</span>
+                <span class="service-pill sp-active" style="font-size:10px;">Delivered</span>
+              </div>
+              <div class="portal-service-row" style="margin-bottom:8px;">
+                <span class="service-status-dot dot-green"></span>
+                <span class="service-name" style="font-size:12px;">WhatsApp — +1 (555) 234-5678</span>
+                <span class="service-pill sp-active" style="font-size:10px;">Read</span>
+              </div>
+              <div class="portal-service-row">
+                <span class="service-status-dot dot-amber"></span>
+                <span class="service-name" style="font-size:12px;">Inbound Call — +1 (555) 456-7890</span>
+                <span class="service-pill sp-deployed" style="font-size:10px;">→ CRM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Salesforce Section -->
+  <section class="partner-section partner-section-white" id="salesforce">
+    <div class="container">
+      <div class="partner-grid reverse">
+
+        <!-- Left: Salesforce Console Mock (reversed, visually left) -->
+        <div class="anim-fade-up">
+          <div class="portal-card">
+            <div class="portal-accent-bar" style="background: linear-gradient(90deg, #00A1E0, #0078BF);"></div>
+            <div class="portal-header">
+              <span class="portal-header-dot ph-red"></span>
+              <span class="portal-header-dot ph-yellow"></span>
+              <span class="portal-header-dot ph-green"></span>
+              <span class="portal-title">Salesforce Console</span>
+            </div>
+            <div class="portal-body">
+              <div class="portal-project-row">
+                <span class="portal-project-name">WSAgency-Enterprise</span>
+                <span class="portal-region-tag">NA123</span>
+              </div>
+              <div style="font-size:11px;font-weight:600;color:#6B7280;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:10px;">Recent Leads</div>
+              <div class="crm-contact-row">
+                <span class="service-status-dot dot-green"></span>
+                <span class="crm-contact-name">Daniela F.</span>
+                <span class="crm-score-badge" style="background:rgba(0,161,224,0.15);color:#60A5FA;">SQL</span>
+                <span class="crm-stage">Opportunity</span>
+              </div>
+              <div class="crm-contact-row">
+                <span class="service-status-dot dot-amber"></span>
+                <span class="crm-contact-name">Trevor K.</span>
+                <span class="crm-score-badge score-warm">MQL</span>
+                <span class="crm-stage">Contacted</span>
+              </div>
+              <div class="crm-contact-row">
+                <span class="service-status-dot dot-purple"></span>
+                <span class="crm-contact-name">Aisha B.</span>
+                <span class="crm-score-badge score-hot">SQL</span>
+                <span class="crm-stage">Closed Won</span>
+              </div>
+              <div class="crm-pipeline">
+                <div class="crm-pipeline-label">Open Pipeline Value</div>
+                <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
+                  <span style="font-size:14px;font-weight:700;color:#F9FAFB;">$284,000</span>
+                  <span style="font-size:11px;color:#6B7280;">Open Pipeline</span>
+                </div>
+                <div class="crm-pipeline-bar">
+                  <div class="crm-pipeline-fill" style="width:81%;background:linear-gradient(90deg,#00A1E0,#0078BF);"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="partner-content anim-fade-up">
+          <span class="section-tag">CRM &amp; Enterprise</span>
+          <h2 class="partner-title">Salesforce — Enterprise CRM, Fully Automated</h2>
+          <div class="partner-desc">
+            <p>Salesforce is the CRM of choice for enterprise organizations — and it's where AI outputs need to land for larger clients. As a Salesforce integration partner, we build AI systems that write directly to Salesforce Leads, Contacts, Opportunities, and Activities. Every qualified lead from the AI Receptionist becomes a Salesforce record with complete context attached.</p>
+            <p>Salesforce Flow and Apex integration lets us trigger complex multi-step workflows the moment an AI event occurs. A lead scores above threshold → Salesforce creates an Opportunity → assigns to the right rep → sends an intro email → schedules a follow-up task. All automated. All logged. All visible in your existing Salesforce dashboards.</p>
+            <p>For enterprise clients already using Salesforce Marketing Cloud, we connect the Marketing Dashboard directly to campaign performance data — so AI classification results flow into Salesforce journey builder, updating which nurture track each lead sits in based on real-time campaign performance. No manual segment updates.</p>
+          </div>
+          <div class="capabilities-list">
+            <div class="cap-item"><span class="cap-dot" style="background:#00A1E0;"></span>Salesforce CRM API</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#00A1E0;"></span>Leads &amp; Opportunities</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#00A1E0;"></span>Salesforce Flow</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#00A1E0;"></span>Marketing Cloud</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#00A1E0;"></span>Apex Integration</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#00A1E0;"></span>Einstein Analytics</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Build With Salesforce Integration</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Stripe Section -->
+  <section class="partner-section partner-section-light" id="stripe">
+    <div class="container">
+      <div class="partner-grid">
+
+        <!-- Left: Content -->
+        <div class="partner-content anim-fade-up">
+          <span class="section-tag">Payments &amp; Billing</span>
+          <h2 class="partner-title">Stripe — Payments Wired Into Every Workflow</h2>
+          <div class="partner-desc">
+            <p>Stripe handles payments for millions of businesses — and increasingly, those payments need to be triggered by AI events, not manual processes. When the AI Receptionist books a consultation, Stripe can charge the booking fee automatically. When a subscription renews, Stripe fires a webhook that updates the client's service tier in our systems. Payments become part of the automation, not separate from it.</p>
+            <p>For SaaS and subscription businesses, Stripe Billing integration means the AI layer we build can respond to real billing events. A customer's subscription downgrades → their AI service configuration updates automatically. A trial expires → the AI Receptionist sends a personalized retention message with a Stripe payment link embedded.</p>
+            <p>Stripe's webhook infrastructure lets us build event-driven automations that respond to financial events in real time. Successful charge → update CRM. Refund issued → trigger support workflow. Payment failed → activate dunning sequence. Every payment event becomes an automation trigger.</p>
+          </div>
+          <div class="capabilities-list">
+            <div class="cap-item"><span class="cap-dot" style="background:#635BFF;"></span>Stripe Payments API</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#635BFF;"></span>Stripe Billing</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#635BFF;"></span>Webhooks &amp; Events</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#635BFF;"></span>Payment Links</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#635BFF;"></span>Customer Portal</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#635BFF;"></span>Stripe Connect</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Build With Stripe Integration</a>
+        </div>
+
+        <!-- Right: Stripe Dashboard Mock -->
+        <div class="anim-fade-up">
+          <div class="portal-card">
+            <div class="portal-accent-bar" style="background: linear-gradient(90deg, #635BFF, #4F46E5);"></div>
+            <div class="portal-header">
+              <span class="portal-header-dot ph-red"></span>
+              <span class="portal-header-dot ph-yellow"></span>
+              <span class="portal-header-dot ph-green"></span>
+              <span class="portal-title">Stripe Dashboard</span>
+            </div>
+            <div class="portal-body">
+              <div class="portal-project-row">
+                <span class="portal-project-name" style="font-size:22px;font-weight:800;color:#F9FAFB;">$24,800</span>
+                <span class="portal-region-tag">MRR</span>
+              </div>
+              <div style="font-size:11px;font-weight:600;color:#6B7280;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:10px;">Recent Transactions</div>
+              <div class="portal-service-row" style="margin-bottom:8px;">
+                <span class="service-status-dot dot-green"></span>
+                <span class="service-name">Pro Plan — Monthly</span>
+                <span class="service-value">$299.00</span>
+                <span class="service-pill sp-running" style="font-size:10px;">succeeded</span>
+              </div>
+              <div class="portal-service-row" style="margin-bottom:8px;">
+                <span class="service-status-dot dot-green"></span>
+                <span class="service-name">Enterprise — Annual</span>
+                <span class="service-value">$4,800.00</span>
+                <span class="service-pill sp-running" style="font-size:10px;">succeeded</span>
+              </div>
+              <div class="portal-service-row" style="margin-bottom:14px;">
+                <span class="service-status-dot dot-green"></span>
+                <span class="service-name">Starter — Monthly</span>
+                <span class="service-value">$79.00</span>
+                <span class="service-pill sp-running" style="font-size:10px;">succeeded</span>
+              </div>
+              <div class="portal-cost-row">
+                <span class="cost-label">Next payout</span>
+                <span class="cost-value" style="color:#34D399;">$8,240</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Slack Section -->
+  <section class="partner-section partner-section-white" id="slack">
+    <div class="container">
+      <div class="partner-grid reverse">
+
+        <!-- Left: Slack Workspace Mock (reversed, visually left) -->
+        <div class="anim-fade-up">
+          <div class="portal-card">
+            <div class="portal-accent-bar" style="background: linear-gradient(90deg, #4A154B, #611F69);"></div>
+            <div class="portal-header">
+              <span class="portal-header-dot ph-red"></span>
+              <span class="portal-header-dot ph-yellow"></span>
+              <span class="portal-header-dot ph-green"></span>
+              <span class="portal-title">Slack — WS Agency</span>
+            </div>
+            <div class="portal-body">
+              <div style="font-size:11px;font-weight:600;color:#6B7280;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:12px;">#sales-alerts</div>
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div style="display:flex;gap:10px;align-items:flex-start;">
+                  <div style="width:32px;height:32px;border-radius:6px;background:#10A37F;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;color:#fff;">AI</div>
+                  <div style="flex:1;">
+                    <div style="font-size:12px;font-weight:700;color:#F9FAFB;margin-bottom:3px;">AI Receptionist <span style="font-size:10px;font-weight:400;color:#6B7280;margin-left:6px;">9:04 AM</span></div>
+                    <div style="font-size:12px;color:#D1D5DB;line-height:1.5;">New qualified lead: Marcus T. — Score 87/100 — <span style="color:#60A5FA;text-decoration:underline;cursor:pointer;">View in CRM</span></div>
+                  </div>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start;">
+                  <div style="width:32px;height:32px;border-radius:6px;background:#635BFF;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;color:#fff;">MD</div>
+                  <div style="flex:1;">
+                    <div style="font-size:12px;font-weight:700;color:#F9FAFB;margin-bottom:3px;">Marketing Dashboard <span style="font-size:10px;font-weight:400;color:#6B7280;margin-left:6px;">8:00 AM</span></div>
+                    <div style="font-size:12px;color:#D1D5DB;line-height:1.5;">Morning report ready — 3 campaigns to scale, 1 to pause. ROAS up 14% WoW.</div>
+                  </div>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start;">
+                  <div style="width:32px;height:32px;border-radius:6px;background:#F22F46;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;color:#fff;">AI</div>
+                  <div style="flex:1;">
+                    <div style="font-size:12px;font-weight:700;color:#F9FAFB;margin-bottom:3px;">AI Receptionist <span style="font-size:10px;font-weight:400;color:#6B7280;margin-left:6px;">7:51 AM</span></div>
+                    <div style="font-size:12px;color:#D1D5DB;line-height:1.5;">Call completed: Priya C. — Appointment booked for Thursday 2pm. Confirmation sent.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="partner-content anim-fade-up">
+          <span class="section-tag">Team Communication</span>
+          <h2 class="partner-title">Slack — AI Notifications Where Your Team Already Looks</h2>
+          <div class="partner-desc">
+            <p>Your team is already in Slack. That's where AI outputs belong — not in a separate dashboard nobody checks. Our Slack integration means every AI event your business cares about sends a notification to the right channel, in the right format, at the right time. A high-value lead gets qualified → a Slack alert fires to the sales channel within seconds.</p>
+            <p>Beyond simple notifications, Slack becomes a command interface for AI systems. A team member can DM the AI assistant to pull a campaign summary, check the current lead queue, or trigger a report — without leaving Slack. The AI agent responds inline with structured data, charts, or action buttons.</p>
+            <p>For marketing teams, the daily Marketing Dashboard report doesn't just live in a spreadsheet — it arrives as a formatted Slack message every morning before standup. Campaigns to scale, campaigns to pause, creative to iterate — all surfaced in the channel the team reads first. Decision-ready, not data-heavy.</p>
+          </div>
+          <div class="capabilities-list">
+            <div class="cap-item"><span class="cap-dot" style="background:#4A154B;"></span>Slack API</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#4A154B;"></span>Incoming Webhooks</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#4A154B;"></span>Slash Commands</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#4A154B;"></span>Block Kit UI</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#4A154B;"></span>Bot &amp; App Integration</div>
+            <div class="cap-item"><span class="cap-dot" style="background:#4A154B;"></span>Workflow Builder</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Build With Slack Integration</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Partnership CTA Strip -->
+  <section class="partnership-cta">
+    <div class="container">
+      <div class="partnership-cta-inner anim-fade-up">
+        <h2 class="partnership-cta-headline">Certified across <span>10 major platforms.</span></h2>
+        <p class="partnership-cta-sub">Your business is already using at least one of these platforms. We build the AI layer that makes them work together.</p>
+        <a href="contact.html" class="btn btn-primary">Start Your Integration</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="margin-bottom:12px;display:inline-flex;">
+            <img src="images/logo.png" alt="WS Agency" class="nav-logo-img">
+          </a>
+          <p class="footer-tagline">AI automation systems built for businesses that are serious about scale.</p>
+        </div>
+
+        <div class="footer-nav">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html#what-we-build">What We Build</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="training.html">Training</a></li>
+            <li><a href="agent-platform.html">Agent Platform</a></li>
+            <li><a href="partnerships.html">Partnerships</a></li>
+            <li><a href="ai-insights.html">AI Insights</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Get in Touch</h4>
+          <p>hello@wsagency.com</p>
+          <a href="https://linkedin.com" class="footer-social" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 WS Agency. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/ferrofluid.js"></script>
+  <script src="assets/js/texttype.js"></script>
+  <script src="assets/js/variableproximity.js"></script>
+  <script src="assets/js/script.js"></script>
+  <script src="assets/js/ajax-nav.js"></script>
+  <script src="assets/js/mobile-anim.js"></script>
+  <script src="assets/js/partnerships.js"></script>
+  <script>
+    window.addEventListener('load', function () {
+      var target = document.getElementById('heroVPTarget');
+      if (!target || !window.VariableProximity) return;
+      target.style.fontFamily = "'Roboto Flex', sans-serif";
+      new VariableProximity(target, {
+        label: "Built With the World's Leading Platforms",
+        fromFontVariationSettings: "'wght' 300, 'opsz' 9",
+        toFontVariationSettings:   "'wght' 900, 'opsz' 72",
+        radius: 130,
+        falloff: 'exponential'
+      });
+      var wordSpans = target.querySelectorAll('.vp-word');
+      [4, 5].forEach(function (wi) {
+        if (!wordSpans[wi]) return;
+        wordSpans[wi].querySelectorAll('.vp-letter').forEach(function (ls) {
+          ls.style.color = '#10B981';
+        });
+      });
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      var el = document.getElementById('heroTypeTarget');
+      if (el && window.TextType) {
+        new TextType(el, {
+          texts: [
+            'Google, Microsoft, Meta, Amazon, and HubSpot.',
+            'Certified access to enterprise integrations.',
+            'Partner-exclusive tooling and priority support.',
+            'Direct API access most agencies don\'t have.',
+            'The integrations your business actually needs.'
+          ],
+          typingSpeed: 42,
+          deletingSpeed: 18,
+          pauseDuration: 2400,
+          showCursor: true,
+          cursorCharacter: '|'
+        });
+      }
+    });
+  </script>
+</body>
+</html>

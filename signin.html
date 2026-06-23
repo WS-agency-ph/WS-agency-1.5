@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WS Agency — Sign In</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/mobile-anim.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== BACKGROUND ========== -->
+  <div class="bg-anim">
+    <canvas id="ferrofluid-bg" class="bg-video"></canvas>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="WS Agency" class="nav-logo-img">
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#what-we-build">What We Build</a></li>
+        <li><a href="index.html#how-it-works">How It Works</a></li>
+        <li><a href="index.html#results">Results</a></li>
+        <li><a href="index.html#training">Training</a></li>
+        <li><a href="agent-platform.html">Agent Platform</a></li>
+        <li class="nav-dropdown">
+          <a href="#">Explore <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="dropdown-menu">
+            <a href="partnerships.html">Partnerships</a>
+            <a href="ai-insights.html">AI Insights</a>
+          </div>
+        </li>
+      </ul>
+      <div class="nav-right">
+        <a href="signup.html" class="nav-signin">Create Account</a>
+        <a href="contact.html" class="nav-cta">Get in Touch</a>
+      </div>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+  <main id="page-content">
+
+  <!-- ========== SIGN-IN FORM ========== -->
+  <section class="signin-section">
+    <div class="signin-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="signin-container">
+      <div class="signin-card">
+        <div class="signin-header">
+          <a href="index.html" class="signin-logo">
+            <img src="images/logo.png" alt="WS Agency" class="nav-logo-img">
+          </a>
+          <h1>Welcome back</h1>
+          <p>Sign in to your WS Agency account</p>
+        </div>
+
+        <form class="signin-form" id="signinForm">
+          <div class="signin-field">
+            <label for="signin-email">Email</label>
+            <input type="email" id="signin-email" name="email" placeholder="you@company.com" required>
+          </div>
+          <div class="signin-field">
+            <label for="signin-password">Password</label>
+            <input type="password" id="signin-password" name="password" placeholder="Enter your password" required>
+            <a href="#" class="signin-forgot">Forgot password?</a>
+          </div>
+          <button type="submit" class="btn btn-dark btn-full">Sign In</button>
+        </form>
+
+        <div class="signin-divider">
+          <span>or</span>
+        </div>
+
+        <div class="signin-social">
+          <button class="signin-social-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+            Continue with Google
+          </button>
+        </div>
+
+        <div class="signin-footer">
+          <p>Don't have an account? <a href="signup.html">Sign up</a></p>
+        </div>
+      </div>
+
+      <div class="signin-side">
+        <div class="signin-side-content">
+          <h2>Build AI systems that run your business</h2>
+          <p>Access your custom automations, dashboards, and AI tools from one place.</p>
+          <div class="signin-side-features">
+            <div class="signin-feature">
+              <div class="signin-feature-dot"></div>
+              <span>24/7 AI Receptionist</span>
+            </div>
+            <div class="signin-feature">
+              <div class="signin-feature-dot"></div>
+              <span>Marketing Dashboards</span>
+            </div>
+            <div class="signin-feature">
+              <div class="signin-feature-dot"></div>
+              <span>Hiring Pipeline</span>
+            </div>
+            <div class="signin-feature">
+              <div class="signin-feature-dot"></div>
+              <span>Copy Evaluation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <script src="assets/js/script.js"></script>
+  <script src="assets/js/ajax-nav.js"></script>
+  <script src="assets/js/mobile-anim.js"></script>
+  <script src="assets/js/ferrofluid.js"></script>
+  <script src="assets/js/signin.js"></script>
+</body>
+</html>

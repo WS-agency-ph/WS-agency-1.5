@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WS Agency Training — Enrollment Form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/google-form.css">
+</head>
+<body>
+
+  <div class="gform-top-bar"></div>
+
+  <div class="gform-wrapper">
+    <a href="training.html" class="back-link">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+      Back to Training
+    </a>
+
+    <div class="gform-card" id="gformCard">
+      <div class="gform-header">
+        <h1 class="gform-title">WS Agency AI Automation Training</h1>
+        <p class="gform-description">
+          Fill out this form to enroll in the training program. Fields marked with <span class="required">*</span> are required.
+        </p>
+      </div>
+
+      <!-- Form -->
+      <form id="enrollForm">
+        <div class="gform-fields">
+          <!-- Full Name -->
+          <div class="gform-field">
+            <div class="gform-field-header">
+              <label class="gform-label">Full Name</label>
+              <span class="gform-required">*</span>
+            </div>
+            <input type="text" class="gform-input" placeholder="Your full name" required>
+          </div>
+
+          <!-- Email -->
+          <div class="gform-field">
+            <div class="gform-field-header">
+              <label class="gform-label">Email</label>
+              <span class="gform-required">*</span>
+            </div>
+            <input type="email" class="gform-input" placeholder="you@company.com" required>
+          </div>
+
+          <!-- Company -->
+          <div class="gform-field">
+            <div class="gform-field-header">
+              <label class="gform-label">Company / Business</label>
+              <span class="gform-required">*</span>
+            </div>
+            <input type="text" class="gform-input" placeholder="Your company name" required>
+          </div>
+
+          <!-- Role -->
+          <div class="gform-field">
+            <div class="gform-field-header">
+              <label class="gform-label">Your Role</label>
+              <span class="gform-required">*</span>
+            </div>
+            <div class="gform-radio-group">
+              <label class="gform-radio-label">
+                <input type="radio" name="role" value="Owner / Founder" required>
+                Owner / Founder
+              </label>
+              <label class="gform-radio-label">
+                <input type="radio" name="role" value="Operations Manager">
+                Operations Manager
+              </label>
+              <label class="gform-radio-label">
+                <input type="radio" name="role" value="Marketing / Sales">
+                Marketing / Sales
+              </label>
+              <label class="gform-radio-label">
+                <input type="radio" name="role" value="Technical Lead">
+                Technical Lead
+              </label>
+              <label class="gform-radio-label">
+                <input type="radio" name="role" value="Other">
+                Other
+              </label>
+            </div>
+          </div>
+
+          <!-- Team Size -->
+          <div class="gform-field">
+            <div class="gform-field-header">
+              <label class="gform-label">How many team members will train?</label>
+              <span class="gform-required">*</span>
+            </div>
+            <div class="gform-radio-group">
+              <label class="gform-radio-label">
+                <input type="radio" name="team-size" value="1" required>
+                1 person
+              </label>
+              <label class="gform-radio-label">
+                <input type="radio" name="team-size" value="2-5">
+                2 - 5 people
+              </label>
+              <label class="gform-radio-label">
+                <input type="radio" name="team-size" value="6-10">
+                6 - 10 people
+              </label>
+              <label class="gform-radio-label">
+                <input type="radio" name="team-size" value="10+">
+                10+ people
+              </label>
+            </div>
+          </div>
+
+          <!-- Experience Level -->
+          <div class="gform-field">
+            <div class="gform-field-header">
+              <label class="gform-label">Current AI / automation experience</label>
+            </div>
+            <div class="gform-radio-group">
+              <label class="gform-radio-label">
+                <input type="radio" name="experience" value="None">
+                No experience
+              </label>
+              <label class="gform-radio-label">
+                <input type="radio" name="experience" value="Some">
+                Some experience with tools like Zapier or Make.com
+              </label>
+              <label class="gform-radio-label">
+                <input type="radio" name="experience" value="Advanced">
+                Advanced experience building AI systems
+              </label>
+            </div>
+          </div>
+
+          <!-- What do you want to build? -->
+          <div class="gform-field">
+            <div class="gform-field-header">
+              <label class="gform-label">What systems do you want to build?</label>
+            </div>
+            <div class="gform-checkbox-group">
+              <label class="gform-checkbox-label">
+                <input type="checkbox" name="goals" value="AI Receptionist">
+                AI Receptionist (voice / chat)
+              </label>
+              <label class="gform-checkbox-label">
+                <input type="checkbox" name="goals" value="Marketing Dashboard">
+                Performance Marketing Dashboard
+              </label>
+              <label class="gform-checkbox-label">
+                <input type="checkbox" name="goals" value="Copy Evaluation">
+                Copy Evaluation Tool
+              </label>
+              <label class="gform-checkbox-label">
+                <input type="checkbox" name="goals" value="Hiring Pipeline">
+                Hiring Pipeline Automation
+              </label>
+              <label class="gform-checkbox-label">
+                <input type="checkbox" name="goals" value="Custom">
+                Custom AI system
+              </label>
+            </div>
+          </div>
+
+          <!-- Anything else? -->
+          <div class="gform-field">
+            <div class="gform-field-header">
+              <label class="gform-label">Anything else we should know?</label>
+            </div>
+            <textarea class="gform-textarea" placeholder="Tell us about your business, your timeline, or any specific goals..." rows="4"></textarea>
+            <p class="gform-helper">Optional</p>
+          </div>
+        </div>
+
+        <!-- Submit -->
+        <div class="gform-submit-wrapper">
+          <button type="submit" class="gform-submit">Submit</button>
+        </div>
+      </form>
+
+      <!-- Success message -->
+      <div class="gform-success" id="formSuccess">
+        <div class="gform-success-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>
+        </div>
+        <h3>Your response has been recorded.</h3>
+        <p>We'll review your enrollment and get back to you within 1-2 business days.</p>
+      </div>
+    </div>
+
+    <div class="gform-branding">
+      <p>This content is neither created nor endorsed by WS Agency. <a href="#">Report Abuse</a></p>
+    </div>
+  </div>
+  <script src="assets/js/google-form.js"></script>
+</body>
+</html>

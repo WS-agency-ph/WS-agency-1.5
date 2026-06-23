@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WS Agency — AI Systems Built for Business</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/mobile-anim.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/index.css">
+</head>
+<body>
+
+  <!-- ========== BACKGROUND (ferrofluid WebGL) ========== -->
+  <div class="bg-anim">
+    <canvas id="ferrofluid-bg" class="bg-video"></canvas>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <img src="images/logo.png" alt="WS Agency" class="nav-logo-img">
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-dropdown">
+          <a href="#what-we-build">What We Build <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="dropdown-menu">
+            <a href="#what-we-build" data-popup="0">AI Receptionist</a>
+            <a href="#what-we-build" data-popup="1">Marketing Dashboard</a>
+            <a href="#what-we-build" data-popup="2">Copy Evaluation</a>
+            <a href="#what-we-build" data-popup="3">Hiring Pipeline</a>
+          </div>
+        </li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#training">Training</a></li>
+        <li><a href="agent-platform.html">Agent Platform</a></li>
+        <li class="nav-dropdown">
+          <a href="#">Explore <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="dropdown-menu">
+            <a href="partnerships.html">Partnerships</a>
+            <a href="ai-insights.html">AI Insights</a>
+          </div>
+        </li>
+      </ul>
+      <div class="nav-right">
+        <a href="signin.html" class="nav-signin">Sign in</a>
+        <a href="contact.html" class="nav-cta">Get in Touch</a>
+      </div>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+  <main id="page-content">
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-badge">AI Build Shop</div>
+      <h1 class="hero-headline" id="heroVPTarget">We Build the AI Systems Your Business Actually Needs</h1>
+      <p class="hero-sub">
+        <span id="heroTypeTarget" class="text-type"></span>
+      </p>
+      <div class="hero-actions">
+        <a href="#what-we-build" class="btn btn-primary">See What We've Built</a>
+        <a href="contact.html" class="btn btn-outline">Talk to Us</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="hero-stat-number" data-target="81">0</span><span class="hero-stat-suffix">%</span>
+          <span class="hero-stat-label">Scoring Accuracy</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-number">24/7</span>
+          <span class="hero-stat-label">Lead Handling</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-number">0</span>
+          <span class="hero-stat-label">Manual Input Required</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LOGO WALL / ROULETTE ========== -->
+  <section class="logo-wall">
+    <div class="logo-wall-label">Trusted Tools & Platforms</div>
+    <div class="logo-roulette-wrapper">
+      <div class="logo-roulette" id="logoRoulette">
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          <span>Voice AI</span>
+        </div>
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5" stroke="#0A0F1E" stroke-width="2" fill="none"/></svg>
+          <span>OpenAI</span>
+        </div>
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 12h8M12 8v8" stroke="#0A0F1E" stroke-width="2" fill="none"/></svg>
+          <span>Make.com</span>
+        </div>
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          <span>Retell AI</span>
+        </div>
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16v16H4z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3"/></svg>
+          <span>n8n</span>
+        </div>
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12l3 3 5-5" stroke="#0A0F1E" stroke-width="2" fill="none"/></svg>
+          <span>Google AI</span>
+        </div>
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <span>Zapier</span>
+        </div>
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+          <span>Custom AI</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHAT WE BUILD ========== -->
+  <section class="section section-dark" id="what-we-build">
+    <div class="container">
+      <div class="wwb-layout">
+
+        <!-- Left: sticky intro -->
+        <div class="wwb-left">
+          <span class="section-tag">What We Build</span>
+          <h2 class="wwb-headline">Specific Systems for Specific Problems</h2>
+          <p class="wwb-subtext">Every system is custom-built for your workflow. No templates. No off-the-shelf solutions. Just working automation that runs itself.</p>
+          <div class="wwb-left-stats">
+            <div class="wwb-stat">
+              <span class="wwb-stat-num">4+</span>
+              <span class="wwb-stat-label">Live Systems</span>
+            </div>
+            <div class="wwb-stat">
+              <span class="wwb-stat-num">24/7</span>
+              <span class="wwb-stat-label">Operational</span>
+            </div>
+            <div class="wwb-stat">
+              <span class="wwb-stat-num">100%</span>
+              <span class="wwb-stat-label">Custom Built</span>
+            </div>
+          </div>
+          <div class="wwb-left-cta">
+            <a href="contact.html" class="btn btn-primary">Get Yours Built</a>
+            <a href="#how-it-works" class="btn btn-outline">See How It Works</a>
+          </div>
+        </div><!-- /wwb-left -->
+
+        <!-- Right: filter tabs + horizontal scroll -->
+        <div class="wwb-right">
+
+          <!-- Category filter tabs -->
+          <div class="wwb-tabs" id="wwbTabs">
+            <button class="wwb-tab active" data-filter="all">All Systems</button>
+            <button class="wwb-tab" data-filter="voice">Voice AI</button>
+            <button class="wwb-tab" data-filter="marketing">Marketing</button>
+            <button class="wwb-tab" data-filter="content">Content</button>
+            <button class="wwb-tab" data-filter="hiring">Hiring</button>
+          </div>
+
+          <!-- Horizontal scroll track -->
+          <div class="wwb-track" id="wwbTrack">
+
+            <!-- Card 0: AI Receptionist -->
+            <div class="wwb-card" data-cat="voice" data-popup="0">
+              <div class="wwb-card-visual">
+                <img src="images/AI%20receptionist.png" alt="AI Receptionist interface" loading="lazy">
+                <div class="wwb-card-overlay"></div>
+                <div class="wwb-card-badge">
+                  <span class="wwb-badge-dot"></span> Live 24/7
+                </div>
+              </div>
+              <div class="wwb-card-body">
+                <span class="wwb-cat-pill">Voice AI</span>
+                <h3>AI Receptionist</h3>
+                <p>Handles inbound calls 24/7, qualifies leads, and books appointments directly into your calendar. No manual input.</p>
+                <ul class="wwb-feat-list">
+                  <li>Automated call &amp; message handling</li>
+                  <li>Intelligent lead qualification</li>
+                  <li>Auto calendar booking</li>
+                </ul>
+                <div class="wwb-card-foot">
+                  <div class="wwb-best-for">
+                    <span class="wwb-best-label">Best for</span>
+                    <div class="wwb-tags">
+                      <span class="wwb-tag">Service Biz</span>
+                      <span class="wwb-tag">Medical</span>
+                      <span class="wwb-tag">Real Estate</span>
+                    </div>
+                  </div>
+                  <button class="btn btn-primary panel-learn-more" data-popup="0">Learn More</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 1: Marketing Dashboard -->
+            <div class="wwb-card" data-cat="marketing" data-popup="1">
+              <div class="wwb-card-visual">
+                <img src="images/marketing%20dashboard.png" alt="Marketing Dashboard interface" loading="lazy">
+                <div class="wwb-card-overlay"></div>
+                <div class="wwb-card-badge wwb-badge-blue">
+                  <span class="wwb-badge-dot"></span> Daily Reports
+                </div>
+              </div>
+              <div class="wwb-card-body">
+                <span class="wwb-cat-pill wwb-cat-blue">Marketing</span>
+                <h3>Performance Marketing Dashboard</h3>
+                <p>Pulls daily data from all ad platforms and classifies every campaign. Scale it, kill it, or iterate — delivered before 9AM.</p>
+                <ul class="wwb-feat-list">
+                  <li>Automated daily data pulls</li>
+                  <li>AI campaign classification</li>
+                  <li>Custom reports before 9AM</li>
+                </ul>
+                <div class="wwb-card-foot">
+                  <div class="wwb-best-for">
+                    <span class="wwb-best-label">Best for</span>
+                    <div class="wwb-tags">
+                      <span class="wwb-tag">Ad Agencies</span>
+                      <span class="wwb-tag">E-commerce</span>
+                      <span class="wwb-tag">Media Buyers</span>
+                    </div>
+                  </div>
+                  <button class="btn btn-primary panel-learn-more" data-popup="1">Learn More</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2: Copy Evaluation -->
+            <div class="wwb-card" data-cat="content" data-popup="2">
+              <div class="wwb-card-visual">
+                <img src="images/copy%20evaluation.png" alt="Copy Evaluation interface" loading="lazy">
+                <div class="wwb-card-overlay"></div>
+                <div class="wwb-card-badge wwb-badge-purple">
+                  <span class="wwb-badge-dot"></span> 81% Accuracy
+                </div>
+              </div>
+              <div class="wwb-card-body">
+                <span class="wwb-cat-pill wwb-cat-purple">Content</span>
+                <h3>Copy Evaluation Tool</h3>
+                <p>Scores ad and marketing copy against your rubric before it goes live. Consistent quality checks at any scale.</p>
+                <ul class="wwb-feat-list">
+                  <li>Custom rubric-based scoring</li>
+                  <li>Consistent evaluation at scale</li>
+                  <li>81% accuracy on evaluation tests</li>
+                </ul>
+                <div class="wwb-card-foot">
+                  <div class="wwb-best-for">
+                    <span class="wwb-best-label">Best for</span>
+                    <div class="wwb-tags">
+                      <span class="wwb-tag">Marketing Teams</span>
+                      <span class="wwb-tag">Agencies</span>
+                    </div>
+                  </div>
+                  <button class="btn btn-primary panel-learn-more" data-popup="2">Learn More</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3: Hiring Pipeline -->
+            <div class="wwb-card" data-cat="hiring" data-popup="3">
+              <div class="wwb-card-visual">
+                <img src="images/hiring%20pipeline.png" alt="Hiring Pipeline interface" loading="lazy">
+                <div class="wwb-card-overlay"></div>
+                <div class="wwb-card-badge wwb-badge-green">
+                  <span class="wwb-badge-dot"></span> 100% Automated
+                </div>
+              </div>
+              <div class="wwb-card-body">
+                <span class="wwb-cat-pill wwb-cat-green">Hiring</span>
+                <h3>Hiring Pipeline Automation</h3>
+                <p>Screens applicants automatically, scores them against your criteria, and surfaces the best before anyone reviews.</p>
+                <ul class="wwb-feat-list">
+                  <li>Automatic resume screening</li>
+                  <li>Custom evaluation per role</li>
+                  <li>100% automated initial screening</li>
+                </ul>
+                <div class="wwb-card-foot">
+                  <div class="wwb-best-for">
+                    <span class="wwb-best-label">Best for</span>
+                    <div class="wwb-tags">
+                      <span class="wwb-tag">HR Teams</span>
+                      <span class="wwb-tag">Agencies</span>
+                      <span class="wwb-tag">Fast-growing Biz</span>
+                    </div>
+                  </div>
+                  <button class="btn btn-primary panel-learn-more" data-popup="3">Learn More</button>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /wwb-track -->
+
+          <!-- Scroll controls -->
+          <div class="wwb-controls">
+            <button class="wwb-arrow" id="wwbPrev" aria-label="Previous">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="wwb-dots" id="wwbDots"></div>
+            <button class="wwb-arrow" id="wwbNext" aria-label="Next">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+
+        </div><!-- /wwb-right -->
+      </div><!-- /wwb-layout -->
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="section section-dark" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">How It Works</span>
+        <h2 class="section-title">Three Steps to a Working System</h2>
+        <p class="section-subtitle">From kickoff to live deployment in weeks — no long retainers, no bloated scope.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-number">01</div>
+          <div class="step-line"></div>
+          <h3 class="step-title">We Map the Process</h3>
+          <p class="step-text">We start by understanding exactly what you're doing manually, how often, and what a good outcome looks like.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">02</div>
+          <div class="step-line"></div>
+          <h3 class="step-title">We Build and Test</h3>
+          <p class="step-text">We build it using the right tools for the job. Not a template. Not off-the-shelf. We test it against real data before handing anything over.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <div class="step-line"></div>
+          <h3 class="step-title">You Get a Working System</h3>
+          <p class="step-text">We deploy it, document it, and make sure your team can use it. The system runs. You don't manage it. It manages itself.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESULTS ========== -->
+  <section class="section section-dark" id="results">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Results</span>
+        <h2 class="section-title">Real Numbers from Built Systems</h2>
+        <p class="section-subtitle">These are not projections. These are outcomes from systems already running in production.</p>
+      </div>
+      <div class="results-grid">
+        <div class="result-block">
+          <div class="result-number" data-target="81">0</div>
+          <div class="result-suffix">%</div>
+          <div class="result-label">Scoring accuracy on a 12-topic evaluation test</div>
+        </div>
+        <div class="result-block">
+          <div class="result-number">24/7</div>
+          <div class="result-suffix"></div>
+          <div class="result-label">Lead handling with zero manual input</div>
+        </div>
+        <div class="result-block">
+          <div class="result-number">5AM</div>
+          <div class="result-suffix"></div>
+          <div class="result-label">Daily ad performance classifications delivered before 9AM</div>
+        </div>
+        <div class="result-block">
+          <div class="result-number" data-target="100">0</div>
+          <div class="result-suffix">%</div>
+          <div class="result-label">Automated screening with custom scoring criteria</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CLIENT CREDENTIALS + FEED ========== -->
+  <section class="section section-dark" id="clients">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">In Production</span>
+        <h2 class="section-title">What Clients Are Running</h2>
+        <p class="section-subtitle">Live systems. Real businesses. These automations run every day.</p>
+      </div>
+      <div class="clients-layout">
+
+        <!-- Testimonial cards -->
+        <div class="client-creds-grid">
+
+          <div class="client-cred-card anim-fade-up">
+            <div class="cred-header">
+              <div class="cred-avatar" style="background:linear-gradient(135deg,#F59E0B,#D97706);">T</div>
+              <div class="cred-meta">
+                <div class="cred-name">TechFlow Inc.</div>
+                <div class="cred-role">Marcus T. — Operations Director</div>
+              </div>
+            </div>
+            <div class="cred-stars">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="cred-quote" style="margin-top:12px;">"The AI receptionist handled 47 inbound calls in a single day. We didn't miss a single lead. It qualified and routed every one without a person touching it."</p>
+            <span class="cred-tag" style="background:rgba(245,158,11,0.10);color:#D97706;">AI Receptionist</span>
+          </div>
+
+          <div class="client-cred-card anim-fade-up" style="transition-delay:0.1s">
+            <div class="cred-header">
+              <div class="cred-avatar" style="background:linear-gradient(135deg,#3B82F6,#2563EB);">A</div>
+              <div class="cred-meta">
+                <div class="cred-name">Apex Dental Group</div>
+                <div class="cred-role">Sarah K. — Marketing Manager</div>
+              </div>
+            </div>
+            <div class="cred-stars">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="cred-quote" style="margin-top:12px;">"Our marketing dashboard now delivers campaign scores before we even open our laptops in the morning. We know exactly what to scale and what to pause before 9AM."</p>
+            <span class="cred-tag" style="background:rgba(59,130,246,0.10);color:#2563EB;">Marketing Dashboard</span>
+          </div>
+
+          <div class="client-cred-card anim-fade-up" style="transition-delay:0.2s">
+            <div class="cred-header">
+              <div class="cred-avatar" style="background:linear-gradient(135deg,#10B981,#059669);">M</div>
+              <div class="cred-meta">
+                <div class="cred-name">Meridian Realty</div>
+                <div class="cred-role">James L. — HR Lead</div>
+              </div>
+            </div>
+            <div class="cred-stars">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="cred-quote" style="margin-top:12px;">"Screening 200 applicants used to take us a full week. Now the pipeline scores everyone overnight and we only review the top 10. Saved us 30+ hours last quarter."</p>
+            <span class="cred-tag" style="background:rgba(16,185,129,0.10);color:#059669;">Hiring Pipeline</span>
+          </div>
+
+          <div class="client-cred-card anim-fade-up" style="transition-delay:0.3s">
+            <div class="cred-header">
+              <div class="cred-avatar" style="background:linear-gradient(135deg,#8B5CF6,#7C3AED);">B</div>
+              <div class="cred-meta">
+                <div class="cred-name">Bolt Logistics</div>
+                <div class="cred-role">Nina R. — Creative Director</div>
+              </div>
+            </div>
+            <div class="cred-stars">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="cred-quote" style="margin-top:12px;">"Copy evaluation cut our approval cycle from three days to same-day. Every piece scores against our rubric before it goes live. Consistency went through the roof."</p>
+            <span class="cred-tag" style="background:rgba(139,92,246,0.10);color:#7C3AED;">Copy Evaluator</span>
+          </div>
+
+        </div><!-- /client-creds-grid -->
+
+        <!-- Live activity feed -->
+        <div class="client-feed-panel anim-fade-up" style="transition-delay:0.15s">
+          <div class="feed-panel-header">
+            <div class="feed-panel-title">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2" stroke-linecap="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              Agent Activity
+            </div>
+            <div class="feed-live-badge">
+              <div class="feed-live-dot"></div>
+              Live
+            </div>
+          </div>
+          <div class="feed-list" id="agentFeed">
+            <div class="feed-item feed-item-new">
+              <div class="feed-item-icon" style="background:rgba(245,158,11,0.15);">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.18 2 2 0 012.2 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92v2z"/></svg>
+              </div>
+              <div class="feed-item-body">
+                <div class="feed-item-action">Qualified 3 inbound leads, booked 1 appointment</div>
+                <div class="feed-item-client">AI Receptionist — TechFlow Inc.</div>
+              </div>
+              <div class="feed-item-time">2m ago</div>
+            </div>
+            <div class="feed-item">
+              <div class="feed-item-icon" style="background:rgba(59,130,246,0.15);">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </div>
+              <div class="feed-item-body">
+                <div class="feed-item-action">Scored 8 campaigns — 2 flagged to pause</div>
+                <div class="feed-item-client">Marketing Dashboard — Apex Dental</div>
+              </div>
+              <div class="feed-item-time">14m ago</div>
+            </div>
+            <div class="feed-item">
+              <div class="feed-item-icon" style="background:rgba(16,185,129,0.15);">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a6 6 0 0112 0v2"/></svg>
+              </div>
+              <div class="feed-item-body">
+                <div class="feed-item-action">Screened 23 applicants, surfaced top 3</div>
+                <div class="feed-item-client">Hiring Pipeline — Meridian Realty</div>
+              </div>
+              <div class="feed-item-time">31m ago</div>
+            </div>
+            <div class="feed-item">
+              <div class="feed-item-icon" style="background:rgba(139,92,246,0.15);">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+              </div>
+              <div class="feed-item-body">
+                <div class="feed-item-action">Evaluated 4 ad variants — avg score 7.4/10</div>
+                <div class="feed-item-client">Copy Evaluator — Bolt Logistics</div>
+              </div>
+              <div class="feed-item-time">47m ago</div>
+            </div>
+            <div class="feed-item">
+              <div class="feed-item-icon" style="background:rgba(245,158,11,0.15);">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.18 2 2 0 012.2 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92v2z"/></svg>
+              </div>
+              <div class="feed-item-body">
+                <div class="feed-item-action">Handled 2 after-hours calls, 1 appointment booked</div>
+                <div class="feed-item-client">AI Receptionist — TechFlow Inc.</div>
+              </div>
+              <div class="feed-item-time">1h ago</div>
+            </div>
+            <div class="feed-item">
+              <div class="feed-item-icon" style="background:rgba(59,130,246,0.15);">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </div>
+              <div class="feed-item-body">
+                <div class="feed-item-action">Daily report delivered — 3 campaigns scaled</div>
+                <div class="feed-item-client">Marketing Dashboard — Apex Dental</div>
+              </div>
+              <div class="feed-item-time">2h ago</div>
+            </div>
+            <div class="feed-item">
+              <div class="feed-item-icon" style="background:rgba(16,185,129,0.15);">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a6 6 0 0112 0v2"/></svg>
+              </div>
+              <div class="feed-item-body">
+                <div class="feed-item-action">New role batch — 41 applicants scored overnight</div>
+                <div class="feed-item-client">Hiring Pipeline — Meridian Realty</div>
+              </div>
+              <div class="feed-item-time">3h ago</div>
+            </div>
+          </div>
+          <div class="feed-panel-footer">
+            <span>Showing last 24h of agent activity &bull; All data anonymized</span>
+          </div>
+        </div>
+
+      </div><!-- /clients-layout -->
+    </div>
+  </section>
+
+  <!-- ========== TRAINING PROGRAM ========== -->
+  <section class="section section-dark" id="training">
+    <div class="container">
+      <div class="training-layout">
+        <div class="training-content">
+          <span class="section-tag">Training</span>
+          <h2 class="section-title">We Also Train Your Team</h2>
+          <p class="training-text">For businesses that want to build internal capability, we run a structured training program that takes non-technical staff through real AI automation builds from setup to deployment.</p>
+          <p class="training-text">Your team learns by building. Not by watching slides. By the end, they can build and manage AI systems on their own.</p>
+          <a href="training.html" class="btn btn-primary">Learn About the Program</a>
+        </div>
+        <div class="training-visual">
+          <div class="training-card">
+            <div class="training-card-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <rect x="4" y="8" width="24" height="16" rx="3" stroke="#0A0F1E" stroke-width="2"/>
+                <circle cx="16" cy="16" r="3" fill="#F59E0B"/>
+                <path d="M12 26L16 28L20 26" stroke="#0A0F1E" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h4>Learn by Building</h4>
+            <p>Real systems, real data, real deployment.</p>
+          </div>
+          <div class="training-card">
+            <div class="training-card-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="12" r="5" stroke="#0A0F1E" stroke-width="2"/>
+                <path d="M8 26C8 22.134 11.134 19 16 19C20.866 19 24 22.134 24 26" stroke="#0A0F1E" stroke-width="2" stroke-linecap="round"/>
+                <path d="M22 10L24 8M24 8L26 10M24 8V14" stroke="#10B981" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h4>Non-Technical Friendly</h4>
+            <p>No coding background required. We start from zero.</p>
+          </div>
+          <div class="training-card">
+            <div class="training-card-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <path d="M16 6L20 14H28L22 19L24 27L16 22L8 27L10 19L4 14H12L16 6Z" stroke="#0A0F1E" stroke-width="2" fill="none"/>
+                <circle cx="16" cy="16" r="3" fill="#F59E0B"/>
+              </svg>
+            </div>
+            <h4>Production Ready</h4>
+            <p>Graduates build systems that run in live environments.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AGENT PLATFORM TEASER ========== -->
+  <section class="section section-dark" id="agent-platform">
+    <div class="container">
+      <div class="ap-teaser anim-fade-up">
+        <div class="ap-teaser-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M16 4L28 10V22L16 28L4 22V10L16 4Z" stroke="white" stroke-width="1.8" fill="rgba(255,255,255,0.08)"/>
+            <circle cx="16" cy="16" r="3.5" fill="white"/>
+            <path d="M16 9V13M16 19V23M9 16H13M19 16H23" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="ap-teaser-body">
+          <div class="ap-teaser-label">
+            <div class="ap-teaser-dot"></div>
+            Powered by Anthropic
+          </div>
+          <h3>We Build on Claude Code</h3>
+          <p>Every AI system we deliver is developed using Claude Code — Anthropic's frontier AI platform. Frontier reasoning, 200K context window, and safety built in by default. Fast builds. Production-ready agents.</p>
+        </div>
+        <a href="agent-platform.html" class="btn btn-primary">See the Platform &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPLORE SECTION ========== -->
+  <section class="section section-dark" id="explore-more">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Explore</span>
+        <h2 class="section-title">Everything We Offer</h2>
+        <p class="section-subtitle">From custom-built AI systems to team training and platform insights — here's what's available.</p>
+      </div>
+      <div class="explore-grid">
+
+        <a href="training.html" class="explore-card anim-fade-up">
+          <div class="explore-card-icon" style="background:rgba(245,158,11,0.10);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+          </div>
+          <div class="explore-card-body">
+            <span class="explore-card-tag">Training Program</span>
+            <h3 class="explore-card-title">Build AI In-House</h3>
+            <p class="explore-card-desc">A structured program that takes non-technical staff through real AI builds — from zero to production-ready systems, no coding background required.</p>
+          </div>
+          <span class="explore-card-arrow">View Program &rarr;</span>
+        </a>
+
+        <a href="agent-platform.html" class="explore-card anim-fade-up" style="transition-delay:0.08s">
+          <div class="explore-card-icon" style="background:rgba(99,102,241,0.10);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6366F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L22 8.5V15.5L12 22L2 15.5V8.5L12 2z"/><circle cx="12" cy="12" r="2.5" fill="#6366F1"/>
+            </svg>
+          </div>
+          <div class="explore-card-body">
+            <span class="explore-card-tag">Agent Platform</span>
+            <h3 class="explore-card-title">Powered by Claude Code</h3>
+            <p class="explore-card-desc">Every system we build runs on Anthropic's Claude Code — frontier reasoning, 200K context window, and safety built in. See the full platform breakdown.</p>
+          </div>
+          <span class="explore-card-arrow">See Platform &rarr;</span>
+        </a>
+
+        <a href="partnerships.html" class="explore-card anim-fade-up" style="transition-delay:0.16s">
+          <div class="explore-card-icon" style="background:rgba(16,163,127,0.10);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10A37F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <div class="explore-card-body">
+            <span class="explore-card-tag">Partnerships</span>
+            <h3 class="explore-card-title">10 Major Platforms</h3>
+            <p class="explore-card-desc">We're certified across Google, Microsoft, AWS, OpenAI, Salesforce, Stripe, and more — so your systems integrate with the tools you already use.</p>
+          </div>
+          <span class="explore-card-arrow">View Partners &rarr;</span>
+        </a>
+
+        <a href="ai-insights.html" class="explore-card anim-fade-up" style="transition-delay:0.24s">
+          <div class="explore-card-icon" style="background:rgba(59,130,246,0.10);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+            </svg>
+          </div>
+          <div class="explore-card-body">
+            <span class="explore-card-tag">AI Insights</span>
+            <h3 class="explore-card-title">Industry Articles & Analysis</h3>
+            <p class="explore-card-desc">Practical AI strategy for business operators — covering voice AI, marketing automation, hiring pipelines, and real implementation guides.</p>
+          </div>
+          <span class="explore-card-arrow">Read Articles &rarr;</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="images/logo.png" alt="WS Agency" class="nav-logo-img">
+          </a>
+          <p class="footer-tagline">AI systems built for business. Not theory. Not consulting. Working automation.</p>
+        </div>
+        <div class="footer-nav">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#what-we-build">What We Build</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Get in Touch</h4>
+          <p>hello@wsagency.com</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 WS Agency. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SERVICE POPUP MODAL ========== -->
+  <div class="popup-overlay" id="popupOverlay">
+    <div class="popup-modal" id="popupModal">
+      <button class="popup-close" id="popupClose" aria-label="Close popup">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="popup-header">
+        <div class="popup-icon" id="popupIcon"></div>
+        <div class="popup-header-text">
+          <h3 class="popup-title" id="popupTitle"></h3>
+          <p class="popup-description" id="popupDescription"></p>
+        </div>
+      </div>
+      <div class="popup-body" id="popupFeatures"></div>
+      <div class="popup-actions">
+        <a href="contact.html" class="btn btn-primary popup-cta" id="popupCta">Get This Built</a>
+        <button class="btn btn-outline popup-dismiss" id="popupDismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/ferrofluid.js"></script>
+  <script src="assets/js/texttype.js"></script>
+  <script src="assets/js/variableproximity.js"></script>
+  <script src="assets/js/script.js"></script>
+  <script src="assets/js/ajax-nav.js"></script>
+  <script src="assets/js/mobile-anim.js"></script>
+  <script src="assets/js/index.js"></script>
+  <script>
+    // VariableProximity on hero headline
+    window.addEventListener('load', function () {
+      var target = document.getElementById('heroVPTarget');
+      if (!target || !window.VariableProximity) return;
+
+      target.style.fontFamily = "'Roboto Flex', sans-serif";
+
+      new VariableProximity(target, {
+        label: 'We Build the AI Systems Your Business Actually Needs',
+        fromFontVariationSettings: "'wght' 300, 'opsz' 9",
+        toFontVariationSettings:   "'wght' 900, 'opsz' 72",
+        radius: 130,
+        falloff: 'exponential'
+      });
+
+      // Color "Actually" (word 7) and "Needs" (word 8) in emerald
+      var wordSpans = target.querySelectorAll('.vp-word');
+      [7, 8].forEach(function (wi) {
+        if (!wordSpans[wi]) return;
+        wordSpans[wi].querySelectorAll('.vp-letter').forEach(function (ls) {
+          ls.style.color = '#10B981';
+        });
+      });
+    });
+
+    // TextType on hero subtitle
+    document.addEventListener('DOMContentLoaded', function () {
+      var el = document.getElementById('heroTypeTarget');
+      if (el && window.TextType) {
+        new TextType(el, {
+          texts: [
+            'Custom lead handling and 24/7 booking automation.',
+            'Performance marketing dashboards delivered by 9AM.',
+            'Hiring pipelines that screen every applicant.',
+            'Copy evaluation tools that catch issues before go-live.',
+            'Built, deployed, and handed over running.'
+          ],
+          typingSpeed: 42,
+          deletingSpeed: 18,
+          pauseDuration: 2400,
+          showCursor: true,
+          cursorCharacter: '|'
+        });
+      }
+    });
+  </script>
+</body>
+</html>
