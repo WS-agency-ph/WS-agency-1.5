@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/certificates.css">
 </head>
 <body>
 
@@ -174,6 +175,7 @@
           <div class="step-line"></div>
           <h3 class="step-title">Certification</h3>
           <p class="step-text">Graduate with the ability to independently build and manage AI automation systems in your business environment.</p>
+          <a href="#certificate" style="display:inline-block;margin-top:10px;font-size:13px;font-weight:600;color:var(--accent-hover);">See a sample certificate &rarr;</a>
         </div>
       </div>
     </div>
@@ -237,6 +239,55 @@
     </div>
   </section>
 
+  <!-- ========== CERTIFICATION ========== -->
+  <section class="section" id="certificate">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Certification</span>
+        <h2 class="section-title">Verify a Graduate</h2>
+      </div>
+      <p class="cert-intro-text">Every person who completes the WS Agency training program receives a certificate with a unique ID. Enter it below to confirm it's genuine.</p>
+
+      <div class="cert-verify-box">
+        <label class="cert-verify-label" for="certIdInput">Certificate ID</label>
+        <div class="cert-verify-form">
+          <input type="text" id="certIdInput" class="cert-verify-input" placeholder="e.g. WSA-2026-0001">
+          <button type="button" class="cert-verify-btn" id="certVerifyBtn">Verify</button>
+        </div>
+        <div class="cert-verify-result" id="certVerifyResult"></div>
+      </div>
+
+      <div class="cert-sample-label">
+        <span class="section-tag">Sample</span>
+        <h2 class="section-title">What a Certificate Looks Like</h2>
+      </div>
+
+      <div class="cert-sample-wrap anim-fade-up">
+        <span class="cert-sample-badge">Sample — Not a Real Graduate</span>
+        <div class="certificate-card">
+          <div class="certificate-inner">
+            <div class="certificate-seal">WS</div>
+            <div class="certificate-kicker">Certificate of Completion</div>
+            <h3 class="certificate-title">AI Automation Training Program</h3>
+            <p class="certificate-presented">This certifies that</p>
+            <div class="certificate-name">— Graduate Name —</div>
+            <p class="certificate-desc">has successfully completed the WS Agency AI Automation Training Program, demonstrating the ability to design, build, and deploy production-ready AI systems.</p>
+            <div class="certificate-footer">
+              <div class="certificate-footer-block">
+                <div class="certificate-footer-label">Certificate ID</div>
+                <div class="certificate-footer-value">WSA-0000-SAMPLE</div>
+              </div>
+              <div class="certificate-footer-block right">
+                <div class="certificate-footer-label">Issued</div>
+                <div class="certificate-footer-value">Upon Completion</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ========== FOOTER ========== -->
   </main>
   <footer class="footer">
@@ -289,7 +340,7 @@
       target.style.fontFamily = "'Roboto Flex', sans-serif";
       new VariableProximity(target, {
         label: 'We Train Your Team to Build AI Systems',
-        fromFontVariationSettings: "'wght' 300, 'opsz' 9",
+        fromFontVariationSettings: "'wght' 700, 'opsz' 30",
         toFontVariationSettings:   "'wght' 900, 'opsz' 72",
         radius: 130,
         falloff: 'exponential'
@@ -320,6 +371,34 @@
           cursorCharacter: '|'
         });
       }
+
+      // Certificate verification (client-side demo lookup —
+      // replace with real issued IDs as graduates complete the program)
+      var VALID_CERTS = {
+        'WSA-0000-SAMPLE': { name: 'Sample Certificate', note: 'This is the sample shown on this page, not a real graduate.' }
+      };
+      var certInput = document.getElementById('certIdInput');
+      var certBtn = document.getElementById('certVerifyBtn');
+      var certResult = document.getElementById('certVerifyResult');
+
+      function verifyCert() {
+        var id = (certInput.value || '').trim().toUpperCase();
+        certResult.classList.remove('show', 'valid', 'invalid');
+        if (!id) return;
+        var match = VALID_CERTS[id];
+        if (match) {
+          certResult.textContent = '✓ Valid certificate — ' + match.note;
+          certResult.classList.add('show', 'valid');
+        } else {
+          certResult.textContent = '✗ No certificate found with that ID. Double-check and try again.';
+          certResult.classList.add('show', 'invalid');
+        }
+      }
+
+      if (certBtn) certBtn.addEventListener('click', verifyCert);
+      if (certInput) certInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') verifyCert();
+      });
     });
   </script>
 </body>

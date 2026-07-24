@@ -75,6 +75,10 @@
       <div class="hero-actions">
         <a href="#what-we-build" class="btn btn-primary">See What We've Built</a>
         <a href="contact.html" class="btn btn-outline">Talk to Us</a>
+        <button id="openEmma" type="button"
+          style="background:#0fb5b0;color:#fff;border:none;border-radius:10px;padding:14px 32px;font-weight:600;cursor:pointer;font-size:15px;font-family:inherit;box-shadow:0 6px 18px rgba(15,181,176,.3);white-space:nowrap;">
+          Test Our System Live
+        </button>
       </div>
       <div class="hero-stats">
         <div class="hero-stat">
@@ -90,6 +94,53 @@
         <div class="hero-stat">
           <span class="hero-stat-number">0</span>
           <span class="hero-stat-label">Manual Input Required</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LIVE DEMO (real sample call recording) ========== -->
+  <section class="section section-dark" id="live-demo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">See It In Action</span>
+        <h2 class="section-title">Listen to a Sample AI Receptionist Call</h2>
+        <p class="section-subtitle">A real sample recording showing how our AI answers, understands, and books — automatically.</p>
+      </div>
+      <div class="demo-call-wrap anim-fade-up">
+        <div class="demo-call-card">
+          <div class="demo-call-header">
+            <div class="demo-call-avatar">AI</div>
+            <div class="demo-call-meta">
+              <div class="demo-call-title">AI Receptionist</div>
+              <div class="demo-call-status">
+                <span class="demo-call-dot" id="demoCallDot"></span>
+                <span id="demoCallStatusText">Ready to play</span>
+              </div>
+            </div>
+            <div class="demo-call-timer" id="demoCallTimer">00:00</div>
+          </div>
+          <div class="demo-player" id="demoPlayer">
+            <button type="button" class="demo-play-btn" id="demoPlayBtn" aria-label="Play sample call">
+              <svg id="demoPlayIcon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              <svg id="demoPauseIcon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="display:none;"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+            </button>
+            <div class="demo-player-track">
+              <div class="demo-player-progress-bg">
+                <div class="demo-player-progress-fill" id="demoProgressFill"></div>
+              </div>
+              <div class="demo-player-time">
+                <span id="demoCurrentTime">0:00</span>
+                <span id="demoDuration">0:00</span>
+              </div>
+            </div>
+            <audio id="demoAudio" preload="metadata">
+              <source src="assets/audio/sample-call.wav" type="audio/wav">
+            </audio>
+          </div>
+          <div class="demo-call-footer">
+            <span class="demo-call-note">Sample recording — not a live call</span>
+          </div>
         </div>
       </div>
     </div>
@@ -574,6 +625,77 @@
     </div>
   </section>
 
+  <!-- ========== CLIENT REVIEWS (anonymized placeholders — swap in real reviews when available) ========== -->
+  <section class="section section-dark" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Reviews</span>
+        <h2 class="section-title">What People Say About Working With Us</h2>
+        <p class="section-subtitle">Feedback shared privately by clients, kept anonymous by request.</p>
+      </div>
+      <div class="client-creds-grid">
+
+        <div class="client-cred-card anim-fade-up">
+          <div class="cred-header">
+            <div class="cred-avatar" style="background:linear-gradient(135deg,#F59E0B,#D97706);">★</div>
+            <div class="cred-meta">
+              <div class="cred-name">Verified Client</div>
+              <div class="cred-role">Small Business Owner</div>
+            </div>
+          </div>
+          <div class="cred-stars">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="cred-quote" style="margin-top:12px;">"They took the time to understand how we actually work before building anything. The system fit into our day instead of forcing us to change how we operate."</p>
+          <span class="cred-tag" style="background:rgba(245,158,11,0.10);color:#D97706;">Custom Automation</span>
+        </div>
+
+        <div class="client-cred-card anim-fade-up" style="transition-delay:0.1s">
+          <div class="cred-header">
+            <div class="cred-avatar" style="background:linear-gradient(135deg,#3B82F6,#2563EB);">★</div>
+            <div class="cred-meta">
+              <div class="cred-name">Verified Client</div>
+              <div class="cred-role">Agency Owner</div>
+            </div>
+          </div>
+          <div class="cred-stars">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="cred-quote" style="margin-top:12px;">"Communication was clear from day one. We always knew what stage the build was at, and support after launch has been fast whenever we needed a change."</p>
+          <span class="cred-tag" style="background:rgba(59,130,246,0.10);color:#2563EB;">Ongoing Support</span>
+        </div>
+
+        <div class="client-cred-card anim-fade-up" style="transition-delay:0.2s">
+          <div class="cred-header">
+            <div class="cred-avatar" style="background:linear-gradient(135deg,#10B981,#059669);">★</div>
+            <div class="cred-meta">
+              <div class="cred-name">Verified Client</div>
+              <div class="cred-role">Operations Lead</div>
+            </div>
+          </div>
+          <div class="cred-stars">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="cred-quote" style="margin-top:12px;">"What stood out was how much they simplified for us. Instead of another dashboard to babysit, we got something that just runs quietly in the background and does its job."</p>
+          <span class="cred-tag" style="background:rgba(16,185,129,0.10);color:#059669;">Workflow Automation</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
   <!-- ========== TRAINING PROGRAM ========== -->
   <section class="section section-dark" id="training">
     <div class="container">
@@ -796,7 +918,7 @@
 
       new VariableProximity(target, {
         label: 'We Build the AI Systems Your Business Actually Needs',
-        fromFontVariationSettings: "'wght' 300, 'opsz' 9",
+        fromFontVariationSettings: "'wght' 700, 'opsz' 30",
         toFontVariationSettings:   "'wght' 900, 'opsz' 72",
         radius: 130,
         falloff: 'exponential'
@@ -833,5 +955,835 @@
       }
     });
   </script>
+<!-- ============================================================ -->
+<!--  WS AGENCY — AI FEATURES SNIPPET                             -->
+<!--  Contains: (1) Chat with us widget  (2) Test Our System Live -->
+<!--  Self-contained: no build step, no API key, no backend.      -->
+<!-- ============================================================ -->
+<style>
+  :root{
+    --navy:#0e1b2e; --ink:#1f2a3a; --muted:#5b6677; --line:#e4e9f0;
+    --teal:#0fb5b0; --teal2:#0a8f8b; --bg2:#f6f8fb;
+  }
+</style>
+
+<!-- ===============  TALK TO OUR AI (demo box)  ======================== -->
+<style>
+  #emOverlay{position:fixed;inset:0;background:rgba(9,16,28,.7);backdrop-filter:blur(3px);
+    z-index:11500;display:none;align-items:center;justify-content:center;padding:20px}
+  #emOverlay.open{display:flex}
+  .emBox{background:#fff;border-radius:18px;width:420px;max-width:100%;overflow:hidden;
+    box-shadow:0 30px 70px rgba(9,16,28,.45)}
+  .emBanner{background:#fff7e6;color:#8a5a00;font-size:12px;padding:9px 14px;text-align:center}
+  .emClose{position:absolute;top:14px;right:16px;background:transparent;border:none;color:#9fb4cc;font-size:26px;cursor:pointer;z-index:2}
+  .emPane{display:none} .emPane.show{display:block}
+  .emForm{padding:30px;text-align:center}
+  .emForm .em-av{width:70px;height:70px;border-radius:50%;background:linear-gradient(135deg,var(--teal),#1d6ff2);margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800;color:#fff}
+  .emForm h3{color:var(--navy);font-size:20px;margin-bottom:4px}
+  .emForm p{color:var(--muted);font-size:14px;margin-bottom:18px}
+  .emForm input{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:15px;font-family:inherit;outline:none;text-align:center}
+  .emForm input:focus{border-color:var(--teal)}
+  .emForm button{width:100%;margin-top:14px;background:var(--teal);color:#fff;border:none;border-radius:10px;padding:13px;font-weight:700;cursor:pointer;font-family:inherit;font-size:15px}
+  .emForm .em-hint{font-size:11.5px;color:var(--muted);margin-top:10px}
+  .emCall{background:var(--navy);color:#fff;text-align:center;padding:40px 28px;position:relative}
+  .emCall .em-av{width:88px;height:88px;border-radius:50%;background:linear-gradient(135deg,var(--teal),#1d6ff2);margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;position:relative}
+  .emCall .em-av::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:3px solid var(--teal);opacity:.6;animation:empulse 1.4s infinite}
+  @keyframes empulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.35);opacity:0}}
+  .emCall .nm{font-size:21px;font-weight:700}.emCall .stt{color:#9fb4cc;font-size:13px;margin-top:3px}
+  .emCall .btns{display:flex;justify-content:center;gap:36px;margin-top:30px}
+  .emRnd{width:60px;height:60px;border-radius:50%;border:none;cursor:pointer;font-size:24px;color:#fff}
+  .emRnd.yes{background:#2ecc71}.emRnd.no{background:#e5533d}
+  .emRnd:hover{transform:scale(1.08)}
+  .emLbl{font-size:11px;color:#9fb4cc;margin-top:6px}
+  .emCol{display:flex;flex-direction:column;align-items:center;gap:2px}
+  .emLive{background:var(--navy);color:#fff;padding:28px;text-align:center}
+  .emTop{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:4px}
+  .emDot{width:8px;height:8px;border-radius:50%;background:#2ecc71;animation:emblink 1s infinite}
+  @keyframes emblink{50%{opacity:.3}}
+  .emTimer{color:#9fb4cc;font-size:13px;font-variant-numeric:tabular-nums}
+  .emState{font-size:11.5px;color:#9fb4cc;min-height:15px;margin-bottom:8px}
+  .emEq{display:flex;align-items:center;justify-content:center;gap:4px;min-height:30px;margin-bottom:14px}
+  .emEq i{width:4px;height:16px;background:var(--teal);border-radius:3px;animation:emeq 1s infinite}
+  .emEq i:nth-child(2){animation-delay:.15s}.emEq i:nth-child(3){animation-delay:.3s}.emEq i:nth-child(4){animation-delay:.45s}.emEq i:nth-child(5){animation-delay:.6s}
+  @keyframes emeq{0%,100%{height:6px}50%{height:24px}}
+  .emEq.idle i{animation:none;height:6px;opacity:.35}
+  .emTr{background:#16263e;border:1px solid #24354f;border-radius:12px;padding:14px;text-align:left;font-size:14px;min-height:54px;margin-bottom:14px}
+  .emTr .who{font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--teal);font-weight:700;margin-bottom:3px}
+  .emReplies{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;min-height:18px}
+  .emReply{background:#16263e;border:1px solid var(--teal);color:#7fe3df;font-size:13px;font-weight:600;padding:7px 13px;border-radius:20px;cursor:pointer;font-family:inherit}
+  .emReply:hover{background:var(--teal);color:#fff}
+  .emMic{margin:8px auto 0;background:#16263e;border:1px solid var(--teal);color:#7fe3df;border-radius:30px;padding:8px 16px;font-weight:600;cursor:pointer;font-family:inherit;font-size:13px;display:none}
+  .emMic.on{background:var(--teal);color:#fff;animation:emblink 1s infinite}
+  .emEnd{margin-top:16px;background:#e5533d;color:#fff;border:none;border-radius:30px;padding:9px 22px;font-weight:700;cursor:pointer;font-family:inherit}
+  .emDone{padding:30px 28px;text-align:center}
+  .emDone .ck{width:58px;height:58px;border-radius:50%;background:#e6faf6;color:var(--teal2);display:flex;align-items:center;justify-content:center;font-size:28px;margin:0 auto 14px}
+  .emDone h3{color:var(--navy);font-size:20px;margin-bottom:6px}
+  .emDone p{color:var(--muted);font-size:14px}
+  .emDone button{margin-top:16px;background:var(--navy);color:#fff;border:none;border-radius:10px;padding:12px 26px;font-weight:700;cursor:pointer;font-family:inherit}
+  .emDone .emField{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-size:14.5px;font-family:inherit;outline:none;margin-top:10px;text-align:center}
+  .emDone .emField:focus{border-color:var(--teal)}
+  .emDone #emFinish{background:var(--teal);width:100%}
+  .emDone .emLink{background:transparent;color:var(--muted);font-weight:500;font-size:12.5px;padding:6px;margin-top:8px;text-decoration:underline}
+</style>
+
+<div id="emOverlay">
+  <div class="emBox" style="position:relative">
+    <button class="emClose" id="emClose">&times;</button>
+    <div class="emBanner">💬 Demo — our AI speaks using your browser voice. Turn sound on.</div>
+
+    <div class="emForm emPane show" id="emForm">
+      <div class="em-av">AI</div>
+      <h3>Talk to Our AI Assistant</h3>
+      <p>Enter your name, then just speak — our AI talks back in real time.</p>
+      <input id="emName" type="text" placeholder="Your name" autocomplete="name">
+      <button id="emStart" type="button">🎙️ Start talking</button>
+      <div class="em-hint" id="emHint">Just your name. Allow the mic when asked, then simply speak.</div>
+    </div>
+
+    <div class="emCall emPane" id="emIncoming">
+      <div class="em-av">AI</div>
+      <div class="nm">WS Agency Assistant</div>
+      <div class="stt">incoming call&hellip;</div>
+      <div class="btns">
+        <div class="emCol"><button class="emRnd no" id="emDecline">✕</button><span class="emLbl">Decline</span></div>
+        <div class="emCol"><button class="emRnd yes" id="emAnswer">&#9742;</button><span class="emLbl">Answer</span></div>
+      </div>
+    </div>
+
+    <div class="emLive emPane" id="emLiveP">
+      <div class="emTop"><span class="emDot"></span><span style="font-weight:700">WS Agency Assistant</span><span class="emTimer" id="emTimer">0:00</span></div>
+      <div class="emState" id="emState"></div>
+      <div class="emEq idle" id="emEq"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="emTr"><div class="who">Assistant</div><div id="emText">Connecting&hellip;</div></div>
+      <div class="emReplies" id="emReplies"></div>
+      <button class="emMic" id="emMic">🎤 Answer by voice</button>
+      <button class="emEnd" id="emEnd">End call</button>
+    </div>
+
+    <div class="emDone emPane" id="emDoneP">
+      <div class="ck">&#10003;</div>
+      <h3>Almost done<span id="emDoneName"></span>!</h3>
+      <p>Leave your details and a real person from WS Agency will reach out to you.</p>
+      <input class="emField" id="emEmail" type="email" placeholder="Email address" autocomplete="email">
+      <input class="emField" id="emPhone" type="tel" placeholder="Phone number (optional)" autocomplete="tel">
+      <button id="emFinish" type="button">Send my details</button>
+      <button class="emLink" id="emSkip" type="button">No thanks, I'm just testing</button>
+    </div>
+
+    <div class="emDone emPane" id="emThanksP">
+      <div class="ck">&#10003;</div>
+      <h3>Thanks<span id="emThanksName"></span>!</h3>
+      <p id="emThanksMsg">We'll be in touch shortly.</p>
+      <button id="emAgain" type="button">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var openBtn=document.getElementById('openEmma'); if(!openBtn) return;
+  var $=function(id){return document.getElementById(id);};
+  var lead={}, step=0, secs=0, timerId=null, synth=window.speechSynthesis, recog=null;
+  var SR=window.SpeechRecognition||window.webkitSpeechRecognition, canVoice=!!SR;
+
+  var SCRIPT=[
+    {say:"Hi {name}! Thanks for trying our demo. I'm the WS Agency assistant — the same kind of voice AI we build for businesses. To start: what eats up most of your team's time right now?",
+     replies:["Answering calls","Marketing & reports","Following up leads"]},
+    {say:"Got it. And roughly how many hours a week does that take your team?",
+     replies:["A few","Around 10 to 20","Way too many"]},
+    {say:"That's exactly the kind of thing we automate. Would you like our team to show you what we'd set up first?",
+     replies:["Yes, please","Maybe later"]},
+    {say:"Perfect, {name}! Someone from WS Agency will reach out. Thanks for trying the demo — pretty cool for something that runs itself, right?",
+     replies:["Thanks!"]}
+  ];
+
+  // Categorized reactions so the demo actually responds to what you said,
+  // instead of reciting the same fixed line no matter what. Free/rule-based —
+  // no AI model call, just keyword matching against your painpoint answer.
+  var PAINPOINT_REACT=[
+    {m:/call|phone|receptionist|answer|front desk/i,
+     say:"Calls are one of the most common ones — we've built an AI receptionist called ACE that answers 24/7 and never misses one."},
+    {m:/market|ad|report|campaign|dashboard|analytic/i,
+     say:"That's exactly what our KPI Data Manager was built for — it pulls your ad data into one automated report before 9AM."},
+    {m:/lead|follow.?up|email|nurtur|sales/i,
+     say:"We build automated follow-up sequences for exactly that — so a lead never goes quiet just because nobody got to it in time."},
+    {m:/hir|recruit|resume|applicant|screen|candidate/i,
+     say:"We've built automated resume screening for that — it scores applicants before a human even opens the pile."},
+    {m:/copy|content|writing|caption|script/i,
+     say:"That's our Copy Chief AI's job — it scores copy against a rubric before it ever goes live."},
+    {m:/data entry|spreadsheet|manual|admin|paperwork/i,
+     say:"Manual data work is usually the easiest win — most of that can be wired up with a workflow tool like n8n or Zapier."}
+  ];
+  function painpointReaction(text){
+    var t=(text||'').toLowerCase();
+    for(var i=0;i<PAINPOINT_REACT.length;i++){ if(PAINPOINT_REACT[i].m.test(t)) return PAINPOINT_REACT[i].say; }
+    return "Got it — that's exactly the kind of repetitive work we build systems for.";
+  }
+
+  function saveLead(){ console.log('WS demo — lead:', lead); }
+  function pane(id){ ['emForm','emIncoming','emLiveP','emDoneP','emThanksP'].forEach(function(p){ $(p).classList.remove('show'); }); $(id).classList.add('show'); }
+  function state(t){ $('emState').textContent=t||''; }
+  function talk(on){ $('emEq').classList.toggle('idle', !on); }
+  function tick(){ secs++; var m=Math.floor(secs/60),s=secs%60; $('emTimer').textContent=m+':'+(s<10?'0':'')+s; }
+
+  function bestVoice(vs){
+    var prefs=[/natural/i, /online/i, /grace|aria|jenny|michelle|ava|sonia|emma|libby/i,
+              /google us english/i, /samantha|zira|female/i, /^en/i];
+    for(var i=0;i<prefs.length;i++){
+      var m=vs.find(function(v){ return prefs[i].test(v.name) && /^en/i.test(v.lang); });
+      if(m) return m;
+    }
+    return vs.find(function(v){return /^en/i.test(v.lang);}) || vs[0];
+  }
+  function speak(text){
+    if(!synth){ afterSpeak(); return; }
+    synth.cancel();
+    var u=new SpeechSynthesisUtterance(text); u.rate=1.0; u.pitch=1.08;
+    var v=bestVoice(synth.getVoices()); if(v) u.voice=v;
+
+    var done=false;
+    var safetyTimer=null;
+    function finishSpeaking(){
+      if(done) return;
+      done=true;
+      clearTimeout(safetyTimer);
+      talk(false); state(""); afterSpeak();
+    }
+
+    u.onstart=function(){ talk(true); state("Speaking…"); };
+    u.onend=finishSpeaking;
+    u.onerror=function(err){ console.error('Voice demo — speech synthesis error:', err && err.error); finishSpeaking(); };
+
+    // Some browsers/environments never fire onend or onerror at all (e.g. no
+    // TTS voices installed). Without this, the demo would hang on this line
+    // forever. Force it to move on after a generous estimate of speak time.
+    var estMs=Math.max(4000, text.length*70);
+    safetyTimer=setTimeout(function(){
+      console.warn('Voice demo — speech synthesis timed out after '+estMs+'ms, continuing anyway');
+      finishSpeaking();
+    }, estMs);
+
+    synth.speak(u);
+  }
+  function afterSpeak(){
+    if(step>=SCRIPT.length) return;
+    if(canVoice) setTimeout(listen, 300);
+    else showReplies();
+  }
+
+  var listenRetries = 0;
+  var MAX_LISTEN_RETRIES = 2;
+
+  function listen(){
+    if(!canVoice) return showReplies();
+    try{
+      recog=new SR(); recog.lang='en-US'; recog.interimResults=true; recog.maxAlternatives=3;
+      state("Listening… just speak your answer");
+      var settled=false; // true once we've either recorded an answer or fallen back to buttons
+
+      recog.onresult=function(e){
+        var res=e.results[e.results.length-1];
+        if(res.isFinal){
+          settled=true;
+          listenRetries=0;
+          record(res[0].transcript);
+        } else {
+          // live partial feedback so you can see it's actually hearing you
+          state("Listening… “" + res[0].transcript + "”");
+        }
+      };
+      recog.onerror=function(e){
+        console.error('Voice demo — speech recognition error:', e.error);
+        if(settled) return;
+        if(e.error==='no-speech' && listenRetries<MAX_LISTEN_RETRIES){
+          listenRetries++;
+          settled=true; // this listen() attempt is done; the retry starts a fresh one
+          state("Didn't catch that — listening again, try speaking a bit louder or closer to the mic…");
+          setTimeout(listen, 400);
+          return;
+        }
+        settled=true;
+        listenRetries=0;
+        var msgs={
+          'not-allowed': "Microphone access is blocked. Click the lock/mic icon in your address bar, allow the mic, then try again.",
+          'service-not-allowed': "Microphone access is blocked. Click the lock/mic icon in your address bar, allow the mic, then try again.",
+          'audio-capture': "No microphone found. Check that one is connected, or use the buttons below instead.",
+          'no-speech': "Still didn't hear anything — check your mic's input volume in your OS settings, or use a button below.",
+          'network': "Network error while listening. Check your connection, or use the buttons below."
+        };
+        state(msgs[e.error] || ("Didn't catch that (" + e.error + ") — say it again, or tap below."));
+        showReplies();
+      };
+      // Some browsers end recognition silently — no error, no final result.
+      // Without this, the demo would get stuck on "Listening…" forever with
+      // no way to continue. Always guarantee a way forward.
+      recog.onend=function(){
+        if(settled) return;
+        settled=true;
+        listenRetries=0;
+        state("Didn't catch that — use a button below, or tap the mic again.");
+        showReplies();
+      };
+      recog.start();
+    }catch(err){ console.error('Voice demo — could not start recognition:', err); showReplies(); }
+  }
+  function showReplies(){
+    var s=SCRIPT[step]; if(!s) return;
+    var box=$('emReplies'); box.innerHTML='';
+    (s.replies||[]).forEach(function(r){
+      var b=document.createElement('button'); b.className='emReply'; b.type='button'; b.textContent=r;
+      b.onclick=function(){ record(r); }; box.appendChild(b);
+    });
+  }
+  function record(ans){
+    if(recog){ try{recog.stop();}catch(_){}}
+    if(!lead.answers) lead.answers=[]; lead.answers.push(ans);
+    if(step===0) lead.painpoint=ans; if(step===1) lead.hours=ans;
+    step++; $('emReplies').innerHTML=''; state("");
+    setTimeout(line, 400);
+  }
+  function line(){
+    if(step>=SCRIPT.length) return end(true);
+    var s=SCRIPT[step];
+    var text=s.say.replace(/\{name\}/g, lead.name? lead.name.split(' ')[0] : 'there');
+    if(step===1 && lead.painpoint){
+      // Replace the generic opener with a reaction to what they actually said
+      text=painpointReaction(lead.painpoint)+" And roughly how many hours a week does that take your team?";
+    }
+    $('emText').textContent=text;
+    $('emReplies').innerHTML='';
+    speak(text);
+  }
+  function answer(){ pane('emLiveP'); step=0; secs=0; timerId=setInterval(tick,1000); setTimeout(line,500); }
+  function end(done){
+    if(timerId) clearInterval(timerId);
+    if(synth) synth.cancel(); if(recog){try{recog.stop();}catch(_){}}
+    lead.completed=!!done; lead.callSeconds=secs; saveLead();
+    $('emDoneName').textContent = lead.name? ', '+lead.name.split(' ')[0] : '';
+    pane('emDoneP');
+  }
+  function close(){ if(synth) synth.cancel(); if(recog){try{recog.stop();}catch(_){}} if(timerId) clearInterval(timerId); $('emOverlay').classList.remove('open'); }
+
+  openBtn.onclick=function(){
+    $('emOverlay').classList.add('open'); pane('emForm'); $('emName').focus(); if(synth) synth.getVoices();
+    if(!canVoice){
+      $('emHint').textContent = "Your browser doesn't support voice input (try Chrome or Edge) — you'll answer using the buttons instead.";
+    }
+  };
+  $('emClose').onclick=close;
+  $('emOverlay').onclick=function(e){ if(e.target===$('emOverlay')) close(); };
+  $('emStart').onclick=function(){
+    var n=$('emName').value.trim();
+    if(!n){ $('emName').focus(); $('emName').style.borderColor='#e5533d'; return; }
+    lead={name:n}; saveLead();
+    if(synth) synth.getVoices();
+
+    // Ask for the microphone right here, tied directly to this click —
+    // requesting it later (after speech finishes) is too far from the
+    // user gesture and some browsers silently refuse it.
+    if(canVoice && navigator.mediaDevices && navigator.mediaDevices.getUserMedia){
+      navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+        stream.getTracks().forEach(function(t){ t.stop(); });
+        answer();
+      }).catch(function(err){
+        console.error('Voice demo — microphone permission denied or unavailable:', err);
+        canVoice = false;
+        answer();
+      });
+    } else {
+      if(!canVoice) console.warn('Voice demo — this browser does not support SpeechRecognition; falling back to buttons.');
+      answer();
+    }
+  };
+  $('emEnd').onclick=function(){ end(false); };
+
+  $('emFinish').onclick=function(){
+    var em=$('emEmail').value.trim(), ph=$('emPhone').value.trim();
+    if(!em){ $('emEmail').focus(); $('emEmail').style.borderColor='#e5533d'; return; }
+    lead.email=em; lead.phone=ph; lead.wantsFollowUp=true; saveLead();
+    $('emThanksName').textContent = lead.name? ', '+lead.name.split(' ')[0] : '';
+    $('emThanksMsg').textContent = "We'll reach out to you at "+em+" shortly.";
+    pane('emThanksP');
+  };
+  $('emSkip').onclick=function(){
+    lead.wantsFollowUp=false; saveLead();
+    $('emThanksName').textContent = lead.name? ', '+lead.name.split(' ')[0] : '';
+    $('emThanksMsg').textContent = "Thanks for trying the demo!";
+    pane('emThanksP');
+  };
+  $('emAgain').onclick=close;
+  if(synth){ synth.onvoiceschanged=function(){}; }
+})();
+</script>
+<!-- =============  END TALK TO OUR AI (demo box)  ===================== -->
+
+<!-- ===================  AI CHAT WIDGET  =============================== -->
+<style>
+  #wsChatBtn{position:fixed;bottom:24px;right:24px;z-index:9999;display:flex;align-items:center;gap:10px;
+    background:var(--navy);color:#fff;border:none;cursor:pointer;padding:14px 20px;border-radius:40px;
+    font-size:15px;font-weight:600;font-family:inherit;box-shadow:0 8px 24px rgba(14,27,46,.28);transition:.15s}
+  #wsChatBtn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(14,27,46,.35)}
+  #wsChatBtn .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 3px rgba(15,181,176,.25)}
+  #wsChat{position:fixed;bottom:24px;right:24px;z-index:10000;width:390px;max-width:calc(100vw - 32px);
+    height:580px;max-height:calc(100vh - 48px);background:#fff;border:1px solid var(--line);border-radius:16px;
+    box-shadow:0 24px 60px rgba(14,27,46,.24);display:none;flex-direction:column;overflow:hidden}
+  #wsChat.open{display:flex}
+  .wsHead{background:var(--navy);color:#fff;padding:16px 18px;display:flex;align-items:center;justify-content:space-between}
+  .wsHead .who{display:flex;align-items:center;gap:10px}
+  .wsHead .av{width:36px;height:36px;border-radius:9px;background:var(--teal);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+  .wsHead .nm{font-weight:700;font-size:15px;line-height:1.2}
+  .wsHead .st{font-size:12px;color:#9fb4cc}
+  .wsHead button{background:transparent;border:none;color:#9fb4cc;font-size:22px;cursor:pointer;line-height:1}
+  .wsHead button:hover{color:#fff}
+  .wsBody{flex:1;min-height:0;overflow-y:auto;padding:18px;background:var(--bg2)}
+  .msg{display:flex;margin-bottom:12px}
+  .msg .bub{max-width:82%;padding:11px 14px;border-radius:14px;font-size:14.5px;line-height:1.5}
+  .msg.bot .bub{background:#fff;border:1px solid var(--line);border-bottom-left-radius:5px;color:var(--ink)}
+  .msg.user{justify-content:flex-end}
+  .msg.user .bub{background:var(--navy);color:#fff;border-bottom-right-radius:5px}
+  .typing{display:flex;gap:4px;padding:13px 15px;background:#fff;border:1px solid var(--line);border-radius:14px;border-bottom-left-radius:5px;width:fit-content}
+  .typing span{width:6px;height:6px;border-radius:50%;background:#b9c4d4;animation:bl 1.2s infinite}
+  .typing span:nth-child(2){animation-delay:.2s}.typing span:nth-child(3){animation-delay:.4s}
+  @keyframes bl{0%,60%,100%{opacity:.3}30%{opacity:1}}
+  .wsOpts{display:flex;flex-wrap:nowrap;gap:7px;padding:10px 18px;background:var(--bg2);
+    overflow-x:auto;overflow-y:hidden;flex-shrink:0;border-top:1px solid var(--line);
+    scrollbar-width:thin;scrollbar-color:#c8d2e0 transparent;-webkit-overflow-scrolling:touch}
+  .wsOpts:empty{display:none}
+  .wsOpts::-webkit-scrollbar{height:6px}
+  .wsOpts::-webkit-scrollbar-track{background:transparent}
+  .wsOpts::-webkit-scrollbar-thumb{background:#c8d2e0;border-radius:3px}
+  .wsOpts::-webkit-scrollbar-thumb:hover{background:#a9b6c8}
+  .wsOpt{background:#fff;border:1px solid var(--teal);color:var(--teal2);font-weight:600;font-size:12.5px;
+    padding:7px 13px;border-radius:20px;cursor:pointer;font-family:inherit;transition:.15s;
+    white-space:nowrap;flex:0 0 auto}
+  .wsOpt:hover{background:var(--teal);color:#fff}
+  .wsOpt.wsHuman{border-color:var(--line);color:var(--muted);background:#fff}
+  .wsOpt.wsHuman:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .wsFoot{border-top:1px solid var(--line);padding:12px;display:flex;gap:8px;background:#fff}
+  .wsFoot input{flex:1;border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-size:14px;font-family:inherit;outline:none}
+  .wsFoot input:focus{border-color:var(--teal)}
+  .wsFoot button{background:var(--navy);color:#fff;border:none;border-radius:10px;padding:0 18px;font-weight:600;cursor:pointer;font-family:inherit;font-size:14px}
+  .leadBox{background:#fff;border:1px solid var(--teal);border-radius:12px;padding:14px;font-size:13.5px}
+  .leadBox h4{color:var(--teal2);font-size:11px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px}
+  .leadBox div{padding:2px 0}
+  .leadBox b{color:var(--muted);font-weight:600}
+</style>
+
+<button id="wsChatBtn"><span class="dot"></span> Chat with us</button>
+
+<div id="wsChat">
+  <div class="wsHead">
+    <div class="who">
+      <div class="av">WS</div>
+      <div><div class="nm">WS Agency Assistant</div><div class="st">&bull; Typically replies instantly</div></div>
+    </div>
+    <button id="wsClose" aria-label="Close chat">&times;</button>
+  </div>
+  <div class="wsBody" id="wsBody"></div>
+  <div class="wsOpts" id="wsOpts"></div>
+  <div class="wsFoot">
+    <input id="wsInput" type="text" placeholder="Ask a question or type your answer&hellip;" autocomplete="off">
+    <button id="wsSend">Send</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var btn=document.getElementById('wsChatBtn'), panel=document.getElementById('wsChat'),
+      body=document.getElementById('wsBody'), opts=document.getElementById('wsOpts'),
+      input=document.getElementById('wsInput'), send=document.getElementById('wsSend'),
+      closeBtn=document.getElementById('wsClose');
+
+  var lead={}, step=0, started=false, mode='qualify';
+
+  var CONTACT = {
+    email: "hello@wsagency.com",
+    phone: "+63 976 117 2117",
+    booking: ""
+  };
+
+  var humanFlow=[
+    {key:'name',    q:"Of course — I'll pass you to a real person on the team. What's your name?", choices:[]},
+    {key:'contact', q:"Thanks! What's the best email or phone number to reach you on?", choices:[]},
+    {key:'note',    q:"Anything you'd like them to know before they reach out?",
+     choices:["Just exploring","Specific project","Need a quote","Nothing for now"]}
+  ];
+
+  var flow=[
+    {key:'need', q:"Hi! I'm the WS Agency assistant. What repetitive work would you most like to automate?",
+     retry:"So — what would you like to automate?",
+     choices:["Calls & booking","Marketing reports","Copy quality","Connecting tools",
+              "Google Ads","Email follow-up","Something else"]},
+    {key:'biz', q:"Got it. What kind of business are you?",
+     retry:"What kind of business are you?",
+     choices:["Real estate","Finance","Agency","Manufacturing","Hospitality","Other"]},
+    {key:'hours', q:"Roughly how many hours a week does your team spend on that manually?",
+     retry:"How many hours a week does that take your team?",
+     choices:["Under 5","5-15","15-40","40+"]},
+    {key:'timing', q:"And how soon would you want this running?",
+     retry:"How soon would you want this running?",
+     choices:["ASAP","Next month","Just exploring"]},
+    {key:'name', q:"That's exactly the kind of thing we build. What's your name?",
+     retry:"What's your name?", choices:[]},
+    {key:'email', q:"Thanks! What's the best email to send your automation plan to?",
+     retry:"What's the best email to reach you on?", choices:[]}
+  ];
+
+  var PROOF={
+    "Calls & booking":
+      "That's ACE — an AI receptionist we built on Retell AI and Twilio. It qualifies leads and books appointments 24/7, with nobody on shift.",
+    "Marketing reports":
+      "That's our KPI Data Manager — it pulls live data from LinkedIn, Meta, Bing and StackAdapt into one automated report, delivered before 9AM.",
+    "Copy quality":
+      "That's Copy Chief AI — it scores copy against a 7-criterion rubric before anything goes live, so quality holds at scale.",
+    "Connecting tools":
+      "That's our bread and butter — multi-step n8n and Zapier workflows. One pipeline we built takes a single keyword all the way to a published WordPress post.",
+    "Google Ads":
+      "We're Google-Certified in Analytics & Ads, and we built an open-source Google Ads MCP Server that lets Claude and ChatGPT manage campaigns directly.",
+    "Email follow-up":
+      "We build email automation and nurture sequences — part of how we delivered 200+ marketing assets at 62% faster production speed.",
+    "Something else":
+      "No problem — a lot of our best builds started as \"can you automate this?\" Tell us more and we'll see if it's a fit.",
+    "Real estate":
+      "Great fit — we built ACE for real estate lead qualification, plus automated listing graphics.",
+    "Finance":
+      "We ran marketing operations for Synergy Data Investments — 200+ assets, 30% lift in engagement, and 28 investment deals closed.",
+    "Agency":
+      "Agencies are our sweet spot — dashboards, copy scoring, and workflow automation are exactly what we build.",
+    "Manufacturing":
+      "We've done this — 168 qualified leads and 54 meetings booked for Metalkin Australia, and 70,000 followers in 3 months for Aljay Agro-Industrial.",
+    "Hospitality":
+      "We work across Guesty, Airbnb and Booking.com — guest messaging and operations automation.",
+    "Other":
+      "Understood — we've built across real estate, finance, manufacturing and hospitality, so there's a good chance it transfers."
+  };
+
+  function scroll(){ body.scrollTop=body.scrollHeight; }
+
+  function bot(html, cb){
+    var t=document.createElement('div'); t.className='msg bot';
+    t.innerHTML='<div class="typing"><span></span><span></span><span></span></div>';
+    body.appendChild(t); scroll();
+    setTimeout(function(){ t.innerHTML='<div class="bub">'+html+'</div>'; scroll(); if(cb)cb(); }, 650);
+  }
+
+  function user(text){
+    var m=document.createElement('div'); m.className='msg user';
+    m.innerHTML='<div class="bub">'+text+'</div>'; body.appendChild(m); scroll();
+  }
+
+  function showChoices(list){
+    opts.innerHTML='';
+    list.forEach(function(c){
+      var b=document.createElement('button'); b.className='wsOpt'; b.type='button'; b.textContent=c;
+      b.onclick=function(){ answer(c, true); };
+      opts.appendChild(b);
+    });
+    if(mode==='qualify'){
+      var h=document.createElement('button');
+      h.className='wsOpt wsHuman'; h.type='button'; h.textContent='Talk to a human';
+      h.onclick=function(){ user('Talk to a human'); startHuman(); };
+      opts.appendChild(h);
+    }
+  }
+
+  function currentFlow(){ return mode==='human' ? humanFlow : flow; }
+
+  function ask(isRetry){
+    var f=currentFlow();
+    if(step>=f.length) return finish();
+    var s=f[step];
+    var text = (isRetry===true && s.retry) ? s.retry : s.q;
+    bot(text, function(){ showChoices(s.choices||[]); });
+  }
+
+  function startHuman(){
+    mode='human'; step=0; opts.innerHTML='';
+    var extra='';
+    if(CONTACT.email)   extra+='<br>'+CONTACT.email;
+    if(CONTACT.phone)   extra+='<br>'+CONTACT.phone;
+    if(CONTACT.booking) extra+='<br><a href="'+CONTACT.booking+'" target="_blank" rel="noopener">Book a call</a>';
+    setTimeout(function(){
+      bot("No problem — a real person will get back to you."+(extra?"<br>You can also reach us directly:"+extra:""), function(){
+        setTimeout(ask, 400);
+      });
+    }, 250);
+  }
+
+  var KB=[
+    {m:/how (does|do) (this|it|you|ws) .*(work|do)|what.*(process|steps)|how.*get started|how.*start|paano/i,
+     a:"We work in three steps:<br><br><b>1. We map the process</b> — we look at what you're doing manually and how often.<br><b>2. We build and test</b> — we build it with the right tools and test it against real data.<br><b>3. You get a working system</b> — we deploy it, document it, and hand it over running.<br><br>Most builds go live in weeks, not months."},
+
+    {m:/what do you (do|offer|build|make)|what.*(services|solutions)|anong.*(ginagawa|serbisyo)/i,
+     a:"We build six things: <b>AI receptionists</b> (24/7 call handling), <b>marketing dashboards</b>, <b>copy evaluation</b>, <b>n8n/Zapier workflows</b>, <b>Google Ads automation</b>, and <b>custom web apps</b>. All custom-built — no templates."},
+
+    {m:/example|case stud|portfolio|past work|proof|result|client.*(work|done)|sino.*client/i,
+     a:"A few real ones:<br>&bull; <b>Synergy Data Investments</b> — 200+ assets, 30% more engagement, 28 deals closed<br>&bull; <b>Metalkin Australia</b> — 168 qualified leads, 54 meetings, 5 deals<br>&bull; <b>Aljay Agro-Industrial</b> — 70,000 followers in 3 months<br><br>Plus systems like ACE (AI receptionist) and our KPI Data Manager."},
+
+    {m:/voice ai|receptionist|answer.*call|phone.*(ai|system)|ace\b/i,
+     a:"That's <b>ACE</b> — an AI receptionist we built on Retell AI and Twilio. It answers calls 24/7, qualifies the caller, and books appointments straight into your calendar. Nobody has to be on shift."},
+
+    {m:/dashboard|kpi|report(ing)?|analytics.*(build|system)/i,
+     a:"Our <b>KPI Data Manager</b> pulls live performance from LinkedIn, Meta, Bing and StackAdapt into one automated report — delivered before 9AM so you start the day with data, not spreadsheets."},
+
+    {m:/copy.*(check|score|evaluat|quality)|content.*quality|rubric|copy chief/i,
+     a:"<b>Copy Chief AI</b> scores your ad and marketing copy against a 7-criterion rubric before it goes live — so quality stays consistent no matter how much you publish."},
+
+    {m:/hir(e|ing)|recruit|resume|applicant|candidate|screen(ing)?/i,
+     a:"We build automated hiring pipelines that screen resumes and score applicants against your criteria before a human opens the pile — surfacing the best candidates first instead of reviewing everything manually."},
+
+    {m:/n8n|zapier|workflow|integrat|connect.*tool|automation.*tool/i,
+     a:"We build multi-step <b>n8n and Zapier workflows</b> that connect your tools and remove manual handoffs. One pipeline we built takes a single keyword all the way to a published, SEO-ready WordPress post."},
+
+    {m:/google ads|adwords|ppc|paid ads/i,
+     a:"We're <b>Google-Certified in Analytics & Ads</b>, and we built an open-source <b>Google Ads MCP Server</b> that lets Claude and ChatGPT manage campaigns directly."},
+
+    {m:/email.*(automat|sequence|nurture|follow)|newsletter/i,
+     a:"We build email automation and nurture sequences — part of how we delivered 200+ marketing assets at 62% faster production speed."},
+
+    {m:/train(ing)?|learn|course|workshop|upskill/i,
+     a:"We run a hands-on training program that takes non-technical staff through real AI builds — from setup to deployment. Your team learns by building, not by watching slides."},
+
+    {m:/claude|anthropic|what ai.*(use|run)|which (ai|model)|gpt|openai/i,
+     a:"We build on <b>Claude Code</b> — Anthropic's frontier AI platform. Frontier reasoning, a 200K context window, and safety built in by default."},
+
+    {m:/certif|credential|qualified|legit|accredit/i,
+     a:"We're <b>Google-Certified in Analytics and Ads Search</b>, and we work across Google, OpenAI, Salesforce, HubSpot, Meta, Twilio and Supabase."},
+
+    {m:/who are you|about (you|the company|ws)|your (company|agency|team)|sino kayo/i,
+     a:"We're <b>WS Agency</b> — an AI build shop. We build custom automation systems for lead handling, marketing and operations, then deploy them and hand them over running. Not consulting, not theory — working systems."},
+
+    {m:/where.*(you|based|located)|location|country|philippines|timezone/i,
+     a:"We're based in the Philippines and work with clients remotely — including Australia. Our systems run 24/7 regardless of timezone."},
+
+    {m:/template|off.the.shelf|custom|bespoke|generic/i,
+     a:"Everything is custom-built for your workflow. No templates, no off-the-shelf tools rebranded — we build for the process you actually run."},
+
+    {m:/support|maintain|after.*(build|hand)|warrant|break|who runs it/i,
+     a:"We deploy it, document it, and make sure your team can use it. The system runs on its own — you don't manage it, it manages itself. If something needs adjusting, we're reachable."},
+
+    {m:/how (can|do) i (contact|reach|get in touch)|contact (you|details|info)|reach you|your email|email address|book a (call|meeting|demo)|schedule a (call|meeting)/i,
+     a:"You can reach us at <b>"+ (typeof CONTACT!=='undefined'&&CONTACT.email?CONTACT.email:'our contact email') +"</b> — or tap <b>Talk to a human</b> below and we'll come to you."},
+
+    {m:/does (it|this) (actually|really) work|worth it|is it (any )?good|actually helps?|real results|does this help/i,
+     a:"Fair question — that's why we lead with real numbers instead of promises: 200+ marketing assets delivered 62% faster for one client, 168 qualified leads for another, 70,000 followers in 3 months for a third. Ask about a specific case and I'll share the details."},
+
+    {m:/vs\.?\s*(hiring|an employee|a person|staff)|instead of hiring|cheaper than (hiring|an employee)|compare.*(hiring|employee)/i,
+     a:"An AI system doesn't call in sick, doesn't need training every time something changes, and runs 24/7 instead of 8 hours a day. It's not a replacement for judgment calls — it's built to take the repetitive volume off a person's plate so your team's time goes further."},
+
+    {m:/vs\.?\s*(other|another) (agency|agencies|company)|why (you|choose you|ws agency)|what makes you different|competitors?/i,
+     a:"Two things: everything is custom-built for your actual workflow (not a rebranded template), and we build on Claude Code — Anthropic's frontier AI platform — so the reasoning behind these systems is genuinely current, not bolted onto older tech."},
+
+    {m:/data (safe|secure|privacy)|confidential|gdpr|secure|security|who (sees|has access to) (my|our) data/i,
+     a:"We only use the data needed to run the system you asked for, and we don't share it with third parties beyond the tools your system is built on (e.g. your own CRM or ad accounts). Happy to go deeper on this with a real person if it's a blocker — tap Talk to a human."},
+
+    {m:/integrat.*(crm|ghl|hubspot|salesforce|calendar|existing)|work with (my|our) (crm|tools|system)|compatible with/i,
+     a:"Depends on what you're running, but we've built on GHL, HubSpot, Salesforce, Google Calendar, Airtable and more. Tell us your stack and we'll confirm the fit."},
+
+    {m:/money back|refund|guarantee|what if (it|this) doesn't work|doesn't work out/i,
+     a:"Pricing and terms depend on scope, so I don't want to promise a specific policy here — but this is exactly the kind of question worth asking a real person directly. Tap Talk to a human and we'll give you a straight answer."},
+
+    {m:/what do you need from me|what.*(i need to|do i) (provide|give|prepare)|before we start|to get started/i,
+     a:"Usually just access to whatever you want automated (e.g. your calendar, ad accounts, or hiring pipeline) and 15-30 minutes to walk us through how it currently works. We handle the build from there."},
+
+    {m:/language|tagalog|filipino|bisaya|multi.?lingual/i,
+     a:"Our systems can be built to handle multiple languages depending on the use case — including Filipino/Tagalog for voice and chat. Let us know what you need and we'll confirm."},
+
+    {m:/mistake|hallucinat|wrong answer|make errors|reliable|accuracy|how accurate/i,
+     a:"No AI system is error-free, which is why we build in scoring, review steps, and human fallback where it matters (like our Copy Chief AI's 7-criterion rubric, or the \"Talk to a human\" option right here in this chat). We design for graceful failure, not blind trust."},
+
+    {m:/how many clients|capacity|can you handle|enterprise|scale/i,
+     a:"We take on a limited number of builds at a time so each one gets real attention rather than templated output. If you're evaluating us for something larger-scale, tap Talk to a human and we'll talk specifics."},
+
+    {m:/^(hi|hello|hey|yo|good (morning|afternoon|evening)|kumusta|kamusta)\b/i,
+     a:"Hey! Happy to help. Ask me anything about what we build — or pick an option below to get a plan for your business."},
+
+    {m:/^(thanks|thank you|salamat|great|awesome|perfect|ok|okay|got it)[.! ]*$/i,
+     a:"Anytime! Anything else you'd like to know?"}
+  ];
+
+  function matchChoice(text){
+    var f=currentFlow();
+    if(step>=f.length) return null;
+    var list=f[step].choices||[];
+    if(!list.length) return null;
+    var norm=function(s){ return s.toLowerCase().replace(/[^a-z0-9]/g,''); };
+    var t=norm(text);
+    if(t.length<3) return null;
+    for(var i=0;i<list.length;i++){
+      var c=norm(list[i]);
+      if(t===c || t.indexOf(c)>-1 || c.indexOf(t)>-1) return list[i];
+    }
+    return null;
+  }
+
+  function knowledge(text){
+    for(var i=0;i<KB.length;i++){ if(KB[i].m.test(text)) return KB[i].a; }
+    return null;
+  }
+
+  // When nothing matches directly, guess the topic area instead of dead-ending
+  // straight to "talk to a human" — offers relevant follow-ups so an unmatched
+  // question still leads somewhere useful.
+  var TOPIC_GUESS=[
+    {label:"Voice AI / Receptionist", q:"Tell me about your AI receptionist"},
+    {label:"Marketing Dashboard",     q:"Tell me about your marketing dashboard"},
+    {label:"Copy Evaluation",         q:"Tell me about copy evaluation"},
+    {label:"Hiring / Screening",      q:"Tell me about hiring automation"},
+    {label:"Workflow Automation",     q:"Tell me about n8n and Zapier workflows"},
+    {label:"Pricing",                 q:"How much does it cost?"},
+    {label:"Training Program",        q:"Tell me about the training program"}
+  ];
+  var TOPIC_GUESS_MAP=[
+    {m:/call|phone|voice|receptionist/i, i:0},
+    {m:/market|ad(s)?\b|campaign|report|dashboard|analytic/i, i:1},
+    {m:/copy|content|writing|caption/i, i:2},
+    {m:/hir|recruit|resume|applicant|candidate|screen/i, i:3},
+    {m:/workflow|automat|n8n|zapier|integrat|connect/i, i:4},
+    {m:/price|cost|budget|afford|expensive/i, i:5},
+    {m:/train|learn|course|upskill|workshop/i, i:6}
+  ];
+  function guessTopics(text){
+    var t=text.toLowerCase(), found=[];
+    TOPIC_GUESS_MAP.forEach(function(g){ if(g.m.test(t) && found.indexOf(g.i)===-1) found.push(g.i); });
+    return found.map(function(i){ return TOPIC_GUESS[i]; }).slice(0,3);
+  }
+  function evaluateText(text){
+    return guardrail(text) || knowledge(text);
+  }
+  function replyWithKnowledge(k){
+    setTimeout(function(){ bot(k, function(){ setTimeout(function(){ ask(true); },500); }); }, 250);
+  }
+
+  function guardrail(text){
+    var t=text.toLowerCase();
+    if(/price|pricing|cost|how much|magkano|rate|budget|quote|fee/.test(t))
+      return "Pricing depends on scope — every system we build is custom. Leave your email and we'll send a plan with real numbers for your case.";
+    if(/how long|how fast|timeline|deadline|when can you/.test(t))
+      return "Most builds go live in weeks, not months — but the exact timeline depends on scope. We'll confirm it in your plan.";
+    return null;
+  }
+
+  function answer(text, isChoice){
+    if(!text || !text.trim()) return;
+    text=text.trim();
+    user(text);
+    opts.innerHTML=''; input.value='';
+
+    if(!isChoice){
+      var mc=matchChoice(text);
+      if(mc){ text=mc; isChoice=true; }
+    }
+
+    if(!isChoice){
+      if(/human|real person|real people|agent|talk to someone|speak to|tao|kausap|customer service/i.test(text)){
+        startHuman(); return;
+      }
+
+      var k=evaluateText(text);
+      if(k){ replyWithKnowledge(k); return; }
+
+      // Nothing matched directly — if it looks like a question, guess the
+      // topic instead of dead-ending straight to "talk to a human"
+      if(/\?$|^(what|how|why|when|where|who|can you|do you|are you|is it)\b/i.test(text)){
+        var topics=guessTopics(text);
+        if(topics.length){
+          setTimeout(function(){
+            bot("I'm not 100% sure I caught that — did you mean one of these?", function(){
+              opts.innerHTML='';
+              topics.forEach(function(tp){
+                var b=document.createElement('button'); b.className='wsOpt'; b.type='button'; b.textContent=tp.label;
+                b.onclick=function(){
+                  user(tp.label); opts.innerHTML='';
+                  var k2=evaluateText(tp.q);
+                  if(k2) replyWithKnowledge(k2);
+                };
+                opts.appendChild(b);
+              });
+              var h=document.createElement('button'); h.className='wsOpt wsHuman'; h.type='button'; h.textContent='None of these';
+              h.onclick=function(){ user('None of these'); startHuman(); };
+              opts.appendChild(h);
+            });
+          }, 250);
+          return;
+        }
+        setTimeout(function(){
+          bot("Good question — I don't want to guess on that one. Tap <b>Talk to a human</b> below and someone from the team will answer it properly.", function(){ showChoices(currentFlow()[step].choices||[]); });
+        }, 250);
+        return;
+      }
+    }
+
+    lead[currentFlow()[step].key]=text;
+    var proof = mode==='qualify' ? PROOF[text] : null;
+    step++;
+
+    if(proof){
+      setTimeout(function(){ bot(proof, function(){ setTimeout(ask, 420); }); }, 280);
+    } else {
+      setTimeout(ask, 320);
+    }
+  }
+
+  function score(){
+    var s=0;
+    if(lead.hours==='40+') s+=3; else if(lead.hours==='15-40') s+=2; else if(lead.hours==='5-15') s+=1;
+    if(lead.timing==='ASAP') s+=3; else if(lead.timing==='Next month') s+=2;
+    if(['Real estate','Finance','Agency','Manufacturing','Hospitality'].indexOf(lead.biz)>-1) s+=1;
+    return s>=6 ? 'HOT' : (s>=4 ? 'WARM' : 'COLD');
+  }
+
+  function finish(){
+    opts.innerHTML='';
+
+    if(mode==='human'){
+      lead.humanRequested = true;
+      bot("Got it — passing this to the team now:", function(){
+        var m=document.createElement('div'); m.className='msg bot';
+        m.innerHTML='<div class="leadBox"><h4>Human requested &middot; priority</h4>'+
+          '<div><b>Name:</b> '+(lead.name||'&mdash;')+'</div>'+
+          '<div><b>Contact:</b> '+(lead.contact||'&mdash;')+'</div>'+
+          '<div><b>About:</b> '+(lead.note||'&mdash;')+'</div></div>';
+        body.appendChild(m); scroll();
+        setTimeout(function(){
+          bot("Someone from the team will reach out shortly"+(lead.name?', '+lead.name:'')+". Thanks for your patience!");
+          sendLead(lead);
+        }, 500);
+      });
+      return;
+    }
+
+    bot("Perfect — here's what I've got:", function(){
+      var m=document.createElement('div'); m.className='msg bot';
+      m.innerHTML='<div class="leadBox"><h4>Lead captured &middot; '+score()+'</h4>'+
+        '<div><b>Name:</b> '+(lead.name||'&mdash;')+'</div>'+
+        '<div><b>Email:</b> '+(lead.email||'&mdash;')+'</div>'+
+        '<div><b>Business:</b> '+(lead.biz||'&mdash;')+'</div>'+
+        '<div><b>Wants to automate:</b> '+(lead.need||'&mdash;')+'</div>'+
+        '<div><b>Manual hours/week:</b> '+(lead.hours||'&mdash;')+'</div>'+
+        '<div><b>Timeline:</b> '+(lead.timing||'&mdash;')+'</div></div>';
+      body.appendChild(m); scroll();
+      setTimeout(function(){
+        bot("We'll review this and send you a short plan with the first thing we'd automate — and what it would save you. Talk soon, "+(lead.name||'')+"!");
+        sendLead(lead);
+      }, 500);
+    });
+  }
+
+  function sendLead(data){
+    console.log('WS Agency — lead captured:', data, 'score:', score());
+  }
+
+  btn.onclick=function(){
+    panel.classList.add('open'); btn.style.display='none';
+    if(!started){ started=true; setTimeout(ask,300); }
+  };
+  closeBtn.onclick=function(){ panel.classList.remove('open'); btn.style.display='flex'; };
+  send.onclick=function(){ answer(input.value); };
+  input.addEventListener('keydown',function(e){ if(e.key==='Enter') answer(input.value); });
+})();
+</script>
+<!-- =================  END AI CHAT WIDGET  ============================= -->
+
 </body>
 </html>

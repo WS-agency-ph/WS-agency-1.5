@@ -1,0 +1,18 @@
+# Secrets / environment
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Local dev tooling
+_devserver.js
+node_modules/

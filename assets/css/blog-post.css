@@ -1,0 +1,97 @@
+/* ── Blog Post Template ── */
+.section-post-header {
+  padding: 160px 0 40px;
+}
+.post-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-light);
+  margin-bottom: 24px;
+  transition: color 0.2s ease;
+}
+.post-back-link:hover { color: var(--accent); }
+.post-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--text-dark);
+  max-width: 780px;
+  margin: 14px 0 18px;
+}
+.section-post-header .article-meta {
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+.section-post-body {
+  padding: 0 0 100px;
+}
+.post-container {
+  max-width: 720px;
+}
+.post-prose h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 40px 0 14px;
+  letter-spacing: -0.01em;
+}
+.post-prose h2:first-child { margin-top: 0; }
+.post-prose p {
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--text-light);
+  margin: 0 0 18px;
+}
+.post-prose ul, .post-prose ol {
+  margin: 0 0 18px;
+  padding-left: 22px;
+}
+.post-prose li {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text-light);
+  margin-bottom: 8px;
+}
+.post-prose strong { color: var(--text-dark); }
+.post-pullquote {
+  border-left: 3px solid var(--accent);
+  padding: 4px 0 4px 22px;
+  margin: 28px 0;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--text-dark);
+}
+.post-cta-box {
+  margin-top: 48px;
+  padding: 32px;
+  background: rgba(245, 158, 11, 0.06);
+  border: 1px solid rgba(245, 158, 11, 0.15);
+  border-radius: 16px;
+  text-align: center;
+}
+.post-cta-box h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 8px;
+}
+.post-cta-box p {
+  font-size: 14px;
+  color: var(--text-light);
+  margin: 0 0 18px;
+}
+
+@media (max-width: 640px) {
+  .section-post-header { padding: 130px 0 30px; }
+  .post-prose h2 { font-size: 21px; }
+}

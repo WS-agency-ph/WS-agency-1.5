@@ -114,6 +114,40 @@
       flex-shrink: 0;
     }
 
+    /* Live presence badge — online 24/7 */
+    .presence-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 28px;
+      padding: 10px 16px;
+      border-radius: 100px;
+      background: #FFFFFF;
+      border: 1px solid var(--card-border);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+    .presence-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      background: #9CA3AF;
+    }
+    .presence-dot.is-online {
+      background: #10B981;
+      animation: presencePulse 1.6s ease-in-out infinite;
+    }
+    @keyframes presencePulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.8); }
+    }
+    .presence-time {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
     /* Right — form card */
     .contact-page-card {
       background: #FFFFFF;

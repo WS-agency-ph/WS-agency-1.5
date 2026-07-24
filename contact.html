@@ -81,6 +81,12 @@
               <span>No commitment required</span>
             </div>
           </div>
+
+          <div class="presence-badge">
+            <span class="presence-dot" id="presenceDot"></span>
+            <span id="presenceStatus">Checking status&hellip;</span>
+            <span class="presence-time" id="presenceTime"></span>
+          </div>
         </div>
 
         <!-- Right: form card -->
@@ -165,7 +171,7 @@
       target.style.fontFamily = "'Roboto Flex', sans-serif";
       new VariableProximity(target, {
         label: 'Ready to Build Something',
-        fromFontVariationSettings: "'wght' 300, 'opsz' 9",
+        fromFontVariationSettings: "'wght' 700, 'opsz' 30",
         toFontVariationSettings:   "'wght' 900, 'opsz' 72",
         radius: 130,
         falloff: 'exponential'
@@ -195,6 +201,44 @@
           showCursor: true,
           cursorCharacter: '|'
         });
+      }
+
+      // Online/offline presence — real detection based on Philippine time
+      var ONLINE_START_HOUR = 0;  // inclusive, 24h format, PH time
+      var ONLINE_END_HOUR = 24;   // exclusive, 24h format, PH time (0-24 = online all day)
+
+      var presenceDot = document.getElementById('presenceDot');
+      var presenceStatus = document.getElementById('presenceStatus');
+      var presenceTimeEl = document.getElementById('presenceTime');
+
+      if (presenceDot && presenceStatus && presenceTimeEl) {
+        function getPhHour() {
+          var hourStr = new Date().toLocaleString('en-US', {
+            timeZone: 'Asia/Manila',
+            hour: 'numeric',
+            hour12: false
+          });
+          var h = parseInt(hourStr, 10);
+          return h === 24 ? 0 : h;
+        }
+
+        function updatePresence() {
+          var phHour = getPhHour();
+          var online = phHour >= ONLINE_START_HOUR && phHour < ONLINE_END_HOUR;
+
+          presenceDot.classList.toggle('is-online', online);
+          presenceStatus.textContent = online ? 'Online now' : 'Currently offline';
+
+          var phTime = new Date().toLocaleTimeString('en-US', {
+            timeZone: 'Asia/Manila',
+            hour: 'numeric',
+            minute: '2-digit'
+          });
+          presenceTimeEl.textContent = '· ' + phTime + ' in Manila';
+        }
+
+        updatePresence();
+        setInterval(updatePresence, 1000);
       }
     });
   </script>

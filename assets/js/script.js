@@ -1092,6 +1092,99 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // ========================================
+  // Live demo call — real sample recording player
+  // ========================================
+  (function () {
+    const audio = document.getElementById('demoAudio');
+    if (!audio) return;
+    const statusText = document.getElementById('demoCallStatusText');
+    const statusDot = document.getElementById('demoCallDot');
+    const timerEl = document.getElementById('demoCallTimer');
+    const playBtn = document.getElementById('demoPlayBtn');
+    const playIcon = document.getElementById('demoPlayIcon');
+    const pauseIcon = document.getElementById('demoPauseIcon');
+    const progressBg = document.querySelector('.demo-player-progress-bg');
+    const progressFill = document.getElementById('demoProgressFill');
+    const currentTimeEl = document.getElementById('demoCurrentTime');
+    const durationEl = document.getElementById('demoDuration');
+
+    function formatTime(s) {
+      if (!isFinite(s) || s < 0) s = 0;
+      const m = Math.floor(s / 60);
+      const sec = Math.floor(s % 60).toString().padStart(2, '0');
+      return `${m}:${sec}`;
+    }
+
+    audio.addEventListener('loadedmetadata', () => {
+      durationEl.textContent = formatTime(audio.duration);
+      timerEl.textContent = formatTime(audio.duration);
+    });
+
+    audio.addEventListener('error', () => {
+      const code = audio.error ? audio.error.code : 0;
+      const reasons = {
+        1: 'Loading was aborted',
+        2: 'Network error',
+        3: 'Audio could not be decoded',
+        4: 'Audio format not supported by this browser'
+      };
+      statusText.textContent = reasons[code] || 'Could not load audio';
+      statusDot.style.background = '#EF4444';
+      console.error('Demo audio failed to load:', reasons[code] || code, audio.error);
+    });
+
+    playBtn.addEventListener('click', () => {
+      if (audio.error) return;
+      if (audio.paused) {
+        audio.play().catch(err => {
+          statusText.textContent = 'Playback blocked';
+          statusDot.style.background = '#EF4444';
+          console.error('Demo audio play() failed:', err);
+        });
+      } else {
+        audio.pause();
+      }
+    });
+
+    audio.addEventListener('play', () => {
+      playIcon.style.display = 'none';
+      pauseIcon.style.display = '';
+      statusText.textContent = 'Playing…';
+      statusDot.style.background = '#10B981';
+    });
+
+    audio.addEventListener('pause', () => {
+      playIcon.style.display = '';
+      pauseIcon.style.display = 'none';
+      statusText.textContent = 'Paused';
+      statusDot.style.background = '#9CA3AF';
+    });
+
+    audio.addEventListener('ended', () => {
+      playIcon.style.display = '';
+      pauseIcon.style.display = 'none';
+      statusText.textContent = 'Ready to play';
+      statusDot.style.background = '#9CA3AF';
+    });
+
+    audio.addEventListener('timeupdate', () => {
+      const pct = audio.duration ? (audio.currentTime / audio.duration) * 100 : 0;
+      progressFill.style.width = `${pct}%`;
+      currentTimeEl.textContent = formatTime(audio.currentTime);
+      timerEl.textContent = formatTime(audio.duration - audio.currentTime);
+    });
+
+    if (progressBg) {
+      progressBg.addEventListener('click', (e) => {
+        if (!audio.duration) return;
+        const rect = progressBg.getBoundingClientRect();
+        const pct = (e.clientX - rect.left) / rect.width;
+        audio.currentTime = pct * audio.duration;
+      });
+    }
+  })();
+
+  // ========================================
   // wsReinit — called by ajax-nav after each page swap
   // ========================================
   window.wsReinit = function () {
