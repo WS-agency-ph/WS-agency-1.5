@@ -1091,7 +1091,7 @@
      replies:["Answering calls","Marketing & reports","Following up leads"]},
     {say:"Got it. And roughly how many hours a week does that take your team?",
      replies:["A few","Around 10 to 20","Way too many"]},
-    {say:"That's exactly the kind of thing we automate. Would you like our team to show you what we'd set up first?",
+    {say:"Perfect. Automating that is exactly what we do. Would you like our team to show you what we'd set up first?",
      replies:["Yes, please","Maybe later"]},
     {say:"Perfect, {name}! Someone from WS Agency will reach out. Thanks for trying the demo — pretty cool for something that runs itself, right?",
      replies:["Thanks!"]}
@@ -1126,6 +1126,47 @@
   function talk(on){ $('emEq').classList.toggle('idle', !on); }
   function tick(){ secs++; var m=Math.floor(secs/60),s=secs%60; $('emTimer').textContent=m+':'+(s<10?'0':'')+s; }
 
+  // ===== Natural pre-recorded voice (ElevenLabs "Yui") =====
+  var AUDIO_BASE='assets/audio/', emAudio=null;
+  function painpointCat(p){
+    p=(p||'').toLowerCase();
+    // include common mishearings ("false"/"falls" for "calls"); check leads before
+    // marketing so "leads" isn't caught by "ad", and use word boundaries.
+    if(/\b(calls?|falls?|false|phone|receptionist|answer\w*|front desk|inbound)\b/.test(p)) return 'calls';
+    if(/\b(leads?|follow\s?ups?|nurtur\w*|prospect\w*|sales|emails?)\b/.test(p)) return 'leads';
+    if(/\b(market\w*|ads?|advert\w*|reports?|campaigns?|dashboards?|analytic\w*|social)\b/.test(p)) return 'marketing';
+    return 'default';
+  }
+  var STEP1_AUDIO={calls:'emma2-calls.mp3',marketing:'emma2-marketing.mp3',leads:'emma2-leads.mp3','default':'emma2.mp3'};
+  var STEP1_TEXT={
+    calls:"Calls are one of the most common ones — we've built an AI receptionist called ACE that answers 24/7 and never misses one. And roughly how many hours a week does that take your team?",
+    marketing:"That's exactly what our KPI Data Manager was built for — it pulls your ad data into one automated report before 9AM. And roughly how many hours a week does that take your team?",
+    leads:"We build automated follow-up sequences for exactly that — so a lead never goes quiet just because nobody got to it in time. And roughly how many hours a week does that take your team?",
+    'default':"Got it. And roughly how many hours a week does that take your team?"
+  };
+  function audioForStep(){
+    if(step===0) return AUDIO_BASE+'emma1.mp3';
+    if(step===1) return AUDIO_BASE+STEP1_AUDIO[painpointCat(lead.painpoint)];
+    if(step===2) return AUDIO_BASE+'emma3.mp3';
+    if(step===3) return AUDIO_BASE+'emma4.mp3';
+    return null;
+  }
+  function speak(text){
+    var url=audioForStep();
+    if(!url){ ttsSpeak(text); return; }
+    var started=false;
+    try{
+      if(emAudio){ try{emAudio.pause();}catch(_){} }
+      if(synth) synth.cancel();                      // never overlap MP3 with browser voice
+      emAudio=new Audio(url);
+      emAudio.onplay=function(){ started=true; talk(true); state("Speaking…"); };
+      emAudio.onended=function(){ talk(false); state(""); afterSpeak(); };
+      emAudio.onerror=function(){ if(!started) ttsSpeak(text); };   // only if MP3 truly fails
+      var p=emAudio.play();
+      if(p&&p.catch){ p.catch(function(){ if(!started) ttsSpeak(text); }); }
+    }catch(_){ if(!started) ttsSpeak(text); }
+  }
+
   function bestVoice(vs){
     var prefs=[/natural/i, /online/i, /grace|aria|jenny|michelle|ava|sonia|emma|libby/i,
               /google us english/i, /samantha|zira|female/i, /^en/i];
@@ -1135,7 +1176,7 @@
     }
     return vs.find(function(v){return /^en/i.test(v.lang);}) || vs[0];
   }
-  function speak(text){
+  function ttsSpeak(text){   // fallback only, if an MP3 can't load
     if(!synth){ afterSpeak(); return; }
     synth.cancel();
     var u=new SpeechSynthesisUtterance(text); u.rate=1.0; u.pitch=1.08;
@@ -1176,6 +1217,7 @@
 
   function listen(){
     if(!canVoice) return showReplies();
+    if(emAudio){ try{emAudio.pause();}catch(_){} }   // stop AI voice before you talk
     try{
       recog=new SR(); recog.lang='en-US'; recog.interimResults=true; recog.maxAlternatives=3;
       state("Listening… just speak your answer");
@@ -1246,9 +1288,9 @@
     if(step>=SCRIPT.length) return end(true);
     var s=SCRIPT[step];
     var text=s.say.replace(/\{name\}/g, lead.name? lead.name.split(' ')[0] : 'there');
-    if(step===1 && lead.painpoint){
-      // Replace the generic opener with a reaction to what they actually said
-      text=painpointReaction(lead.painpoint)+" And roughly how many hours a week does that take your team?";
+    if(step===1){
+      // Reaction text matched exactly to the recorded Yui audio for that painpoint
+      text=STEP1_TEXT[painpointCat(lead.painpoint)];
     }
     $('emText').textContent=text;
     $('emReplies').innerHTML='';
@@ -1257,12 +1299,12 @@
   function answer(){ pane('emLiveP'); step=0; secs=0; timerId=setInterval(tick,1000); setTimeout(line,500); }
   function end(done){
     if(timerId) clearInterval(timerId);
-    if(synth) synth.cancel(); if(recog){try{recog.stop();}catch(_){}}
+    if(synth) synth.cancel(); if(recog){try{recog.stop();}catch(_){}} if(emAudio){try{emAudio.pause();}catch(_){}}
     lead.completed=!!done; lead.callSeconds=secs; saveLead();
     $('emDoneName').textContent = lead.name? ', '+lead.name.split(' ')[0] : '';
     pane('emDoneP');
   }
-  function close(){ if(synth) synth.cancel(); if(recog){try{recog.stop();}catch(_){}} if(timerId) clearInterval(timerId); $('emOverlay').classList.remove('open'); }
+  function close(){ if(synth) synth.cancel(); if(recog){try{recog.stop();}catch(_){}} if(emAudio){try{emAudio.pause();}catch(_){}} if(timerId) clearInterval(timerId); $('emOverlay').classList.remove('open'); }
 
   openBtn.onclick=function(){
     $('emOverlay').classList.add('open'); pane('emForm'); $('emName').focus(); if(synth) synth.getVoices();
